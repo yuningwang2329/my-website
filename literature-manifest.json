@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generation_id": "a93682048bd71aed",
-  "generated_at": "2026-12-01T12:18:25Z",
+  "generation_id": "a2311e87f577cdc7",
+  "generated_at": "2026-12-01T16:18:27Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 856,
-    "archived": 165,
+    "current": 848,
+    "archived": 172,
     "review": 2000
   },
   "sources": {
@@ -16,17 +16,17 @@
   },
   "current": {
     "path": "fluids.json",
-    "count": 856,
-    "sha256": "170d5c17b788709fb1b58c423ab5072c2cbd8b7c782e15861fef64809093cdf7",
-    "bytes": 1773024
+    "count": 848,
+    "sha256": "5455c4bae02b4b4e4850523c683350590f3c37bb71f8c70bafa4607ce1a5ec43",
+    "bytes": 1754800
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 165,
-      "sha256": "db17ba9de93d4e7d2aed13ea9d73946519e272de3b2387e1c821f5e01811c81f",
-      "bytes": 309945
+      "count": 172,
+      "sha256": "ea7ad11dbd0395bb4a3e527e08bca664811786ecbc5275815eef2b47a2d2d794",
+      "bytes": 325361
     }
   ]
 }
