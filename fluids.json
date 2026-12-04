@@ -23,6 +23,153 @@
     "enrichment_hash": "614c5293a265b0c3553adfab5efd3441c6c5bce4389b3e8068948e8f64c2897e"
   },
   {
+    "id": "arxiv:2612.04248",
+    "title": "Stability of measurable equilibria for compressible two-fluid systems",
+    "authors": "Alexis F. Vasseur, Ewelina Zatorska",
+    "date": "2026-12-04",
+    "discovered_at": "2026-12-04",
+    "submitted_at": "2026-12-02",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.04248",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.04248",
+    "abstract_en": "We prove stability of stationary configurations of two compressible, viscous fluids sharing a common velocity in three space dimensions. At equilibrium, the mixture is at rest and its pressure is constant, but the proportions of the two fluids may vary arbitrarily in space. We allow measurable density profiles, including discontinuities and regions occupied by only one fluid. We consider both the explicit pressure law \\(p(ρ,n)=ρ^γ+n^Γ\\) and the algebraic closure imposing equal phase pressures, for independent exponents \\(γ,Γ\\ge9/5\\). Within the finite-energy weak-solution class constructed by Wen, we show that, as the initial relative-energy distance from a prescribed equilibrium tends to zero, both densities converge strongly to that equilibrium on every fixed finite time interval. The proof uses a comparison state whose composition is transported by the fluid velocity while its pressure remains fixed. Conservation of the partial masses weighted by functions of the transported composition yields a relative-energy estimate without differentiating the equilibrium profile. For the explicit pressure, the physical relative energy controls both densities. For the algebraic closure, an additional conserved quantity distinguishes different compositions at the same pressure. These estimates allow us to pass from comparison with the transported state to stability of the original stationary profile.",
+    "summary_zh": "We prove stability of stationary configurations of two compressible, viscous fluids sharing a common velocity in three space dimensions. At equilibrium, the mixture is at rest and its pressure is constant, but the proportions of the two fl…",
+    "topic": "Other",
+    "topic_tags": [
+      "stability"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "3480372b4587f14546edacc87fee0a124a1f3ffd277e65a8eb9484148a632f2e"
+  },
+  {
+    "id": "arxiv:2612.03927",
+    "title": "Vortex ring expansion mechanism for strong ill-posedness of the Navier--Stokes equations",
+    "authors": "Qionglei Chen, Yaowei Xie",
+    "date": "2026-12-04",
+    "discovered_at": "2026-12-04",
+    "submitted_at": "2026-12-02",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.03927",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.03927",
+    "abstract_en": "We prove strong ill-posedness for the three-dimensional Navier--Stokes equations in $L^p(\\mathbb R^3)$ for $2<p<3$, via norm inflation of the velocity. The range is sharp at both endpoints, since norm inflation is ruled out in $L^2(\\R^3)$ by the energy inequality and in $L^3(\\R^3)$ by Kato's global control for sufficiently small initial data \\cite{Kato84}. The construction exploits the radial expansion of a thin vortex ring driven by a smooth approximation of Hill's spherical vortex, with a fixed fraction of its circulation remaining concentrated on a small scale after expansion.",
+    "summary_zh": "We prove strong ill-posedness for the three-dimensional Navier--Stokes equations in $L^p(\\mathbb R^3)$ for $2<p<3$, via norm inflation of the velocity. The range is sharp at both endpoints, since norm inflation is ruled out in $L^2(\\R^3)$…",
+    "topic": "Euler, Vorticity & Inviscid Flow",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "4030e6070752801af97ef60ccf12193502080ccc50f6d8b522e099ef0778ddd6"
+  },
+  {
+    "id": "arxiv:2612.03895",
+    "title": "Global stability for the 3D anisotropic Boussinesq system in the whole space",
+    "authors": "Lili Du, Mengru Wan",
+    "date": "2026-12-04",
+    "discovered_at": "2026-12-04",
+    "submitted_at": "2026-12-02",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.03895",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.03895",
+    "abstract_en": "In a recent work, Wu and Zhang [Nonlinearity, 34 (2021), 5456--5484] first investigated global $H^2$ stability near the hydrostatic equilibrium for the 3D Boussinesq system with horizontal velocity dissipation and vertical thermal diffusion in a vertically periodic domain under symmetry assumptions, leaving the corresponding stability problem in the whole space $\\mathbb R^3$ open. In this paper, we resolve this open problem by proving global stability in the whole space without any symmetry assumptions. The main difficulty lies in controlling the highest-order nonlinear terms of the temperature equation in the absence of vertical viscosity and horizontal thermal diffusion. Moreover, the vertical Poincaré inequality used in the periodic stability argument is unavailable in $\\mathbb R^3$. Our proof is based on the horizontal Helmholtz decomposition. The key step is to establish a nonlinear space--time estimate for the horizontally divergence-free component by combining horizontal frequency localization with heat semigroup estimates. This estimate involves only the \\(H^2\\) velocity energy and horizontal dissipation. Together with vertical integration by parts for the gradient component, it yields time-integrated bounds for the highest-order temperature transport terms, with constants independent of the time interval, and closes the global \\(H^2\\) energy estimates.",
+    "summary_zh": "In a recent work, Wu and Zhang [Nonlinearity, 34 (2021), 5456--5484] first investigated global $H^2$ stability near the hydrostatic equilibrium for the 3D Boussinesq system with horizontal velocity dissipation and vertical thermal diffusio…",
+    "topic": "Other",
+    "topic_tags": [
+      "stability"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "f65a85ea9996dbebff1a5a6fb660d5344477b95588b4a3981aede13b46a2b8e4"
+  },
+  {
+    "id": "arxiv:2612.03858",
+    "title": "Superexponential mixing with shears and rotations",
+    "authors": "Ahmed Bou-Rabee, William Cooperman",
+    "date": "2026-12-04",
+    "discovered_at": "2026-12-04",
+    "submitted_at": "2026-12-02",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.03858",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.03858",
+    "abstract_en": "We construct an incompressible flow on the torus that mixes superexponentially fast in the $L^1$ norm of the velocity gradient. This answers a question of Bressan, who conjectured an exponential bound.",
+    "summary_zh": "We construct an incompressible flow on the torus that mixes superexponentially fast in the $L^1$ norm of the velocity gradient. This answers a question of Bressan, who conjectured an exponential bound.",
+    "topic": "Hydrodynamic Stability",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "2e1372e0f1e2d197db4afb85b216a5cfb0e9ebacc08a370de04c9bb3798d2e9a"
+  },
+  {
+    "id": "arxiv:2612.03853",
+    "title": "Global well-posedness of strong solutions to the hydrostatic MHD-Boussinesq equations",
+    "authors": "Wenli Zhou, Zhengmao Chen, Rong Rong",
+    "date": "2026-12-04",
+    "discovered_at": "2026-12-04",
+    "submitted_at": "2026-12-02",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.03853",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.03853",
+    "abstract_en": "The hydrostatic MHD-Boussinesq equations are formally obtained by replacing the vertical momentum equation of the MHD-Boussinesq equations with the hydrostatic approximation. This paper is concerned with the initial-boundary value problem of the hydrostatic MHD-Boussinesq equations in the 3-D case. More precisely, we prove the global existence and uniqueness of strong solutions to the hydrostatic MHD-Boussinesq equations for large initial data.",
+    "summary_zh": "The hydrostatic MHD-Boussinesq equations are formally obtained by replacing the vertical momentum equation of the MHD-Boussinesq equations with the hydrostatic approximation. This paper is concerned with the initial-boundary value problem…",
+    "topic": "MHD & Plasma",
+    "topic_tags": [
+      "well-posedness",
+      "global existence"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "da1920567be24f93c492324bc2628fe56ba82a5f6770249c2be8224788f8fdb5"
+  },
+  {
+    "id": "arxiv:2612.02870",
+    "title": "Global regularity for the 2D MHD equations with horizontal dissipation and magnetic diffusion",
+    "authors": "Qian Li, Zhuan Ye",
+    "date": "2026-12-04",
+    "discovered_at": "2026-12-04",
+    "submitted_at": "2026-12-01",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.02870",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.02870",
+    "abstract_en": "We investigate the global regularity of the two-dimensional incompressible magnetohydrodynamic equations with horizontal dissipation and magnetic diffusion on \\(\\mathbb R^2\\). In this partially dissipative setting, the absence of vertical diffusion makes it challenging to obtain uniform control of the full \\(H^1\\)-norm of the solution. We establish the global existence and uniqueness of strong solutions for arbitrary divergence-free initial data in \\(H^1(\\mathbb R^2)\\). The proof is based on the Elsässer formulation and several anisotropic estimates for double Riesz transforms. In particular, we derive uniform bounds for the horizontal and vertical components, together with logarithmic moment estimates for the higher-order Lebesgue norms of the horizontal components. Combining these estimates with anisotropic interpolation inequalities and an Osgood-type argument, we obtain uniform \\(H^1\\) bounds on every finite time interval. These estimates also yield the time-integrability needed to establish global continuation. Our results demonstrate that the directional dissipation, together with the structural coupling between the velocity and magnetic fields, is sufficient to ensure global regularity. In particular, our result resolves the long-standing problem of establishing global regularity for large initial data in the two-dimensional MHD equations with horizontal dissipation and magnetic diffusion.",
+    "summary_zh": "We investigate the global regularity of the two-dimensional incompressible magnetohydrodynamic equations with horizontal dissipation and magnetic diffusion on \\(\\mathbb R^2\\). In this partially dissipative setting, the absence of vertical…",
+    "topic": "MHD & Plasma",
+    "topic_tags": [
+      "global existence"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "580d24b20936013b497545cdcc7e773dae61736a75d1fada0ad8d9e67bbc71d0"
+  },
+  {
     "id": "title:c7a2bc2218ca54d5ca24ebe8",
     "title": "Stability of spherically symmetric stationary solution to the outflow problem for compressible heat-conducting viscous flow",
     "authors": "Yucong Huang, Akitaka Matsumura, Shinya Nishibata",
@@ -48,29 +195,6 @@
     "enrichment_hash": "e443c658f5bb202aa1a2fc8e7f1261b0948881bf8144b107196144d1a3936e07"
   },
   {
-    "id": "doi:10.1112/jlms.70783",
-    "title": "Numerical analysis of the large deviations regime of a kinetic equation with a nonlocal Hamilton–Jacobi limit",
-    "authors": "Hélène Hivert, Tino Laidin",
-    "date": "2026-12-03",
-    "discovered_at": "2026-12-03",
-    "submitted_at": "",
-    "published_online_at": "2026-11-26",
-    "issue_date": "2026-12",
-    "source": "J. Lond. Math. Soc.",
-    "source_group": "high-general-math",
-    "link": "https://doi.org/10.1112/jlms.70783",
-    "doi": "10.1112/jlms.70783",
-    "arxiv_url": "",
-    "abstract_en": "Journal of the London Mathematical Society, Volume 114, Issue 6, December 2026.",
-    "summary_zh": "Journal of the London Mathematical Society, Volume 114, Issue 6, December 2026.",
-    "topic": "Kinetic Theory & Hydrodynamic Limits",
-    "topic_tags": [],
-    "tags": [],
-    "relevance": "unknown",
-    "source_id": "journal-london-mathematical-society",
-    "enrichment_hash": "38558217a0f6bf3eb4619699818641da451e3daa5828be4d5325e1c86a58fc0c"
-  },
-  {
     "id": "doi:10.1007/s00526-026-03457-4",
     "title": "Well-posedness of the 3-D compressible Navier–Stokes equations with density-dependent viscosities in exterior domains with far-field vacuum",
     "authors": "Hairong Liu, Hua Zhong",
@@ -94,6 +218,29 @@
     "relevance": "unknown",
     "source_id": "calculus-variations-pde",
     "enrichment_hash": "06d945e7c63bd7044d3f57873a90acee8737319ae508d15e042ad0ccdca08811"
+  },
+  {
+    "id": "doi:10.1002/cpa.70055",
+    "title": "A Geometric Characterization of Steady Laminar Flow",
+    "authors": "Theodore D. Drivas, Marc Nualart",
+    "date": "2026-12-03",
+    "discovered_at": "2026-12-03",
+    "submitted_at": "",
+    "published_online_at": "2026-07-07",
+    "issue_date": "2026-07-07",
+    "source": "Commun. Pure Appl. Math.",
+    "source_group": "math-fluid-pde",
+    "link": "https://doi.org/10.1002/cpa.70055",
+    "doi": "10.1002/cpa.70055",
+    "arxiv_url": "",
+    "abstract_en": "ABSTRACT\n                  We study the steady states of the Euler equations on the periodic channel or annulus. We show that if these flows are laminar (layered by closed non‐contractible streamlines which foliate the domain), then they must be either parallel or circular flows. We also show that a large subset of these shear flows are isolated from non‐shear stationary states. For Poiseuille flow, , our result shows that all stationary solutions in a sufficiently small  neighbourhood are shear flows. We then show that if  with , then in any  neighbourhood, there exist smooth non‐shear steady states, traveling waves, and quasiperiodic solutions of any number of non‐commensurate frequencies. This proves the rigidity near Poiseuille is sharp. Finally, we prove that on general compact doubly connected domains, laminar steady Euler flows with constant velocity on the boundary must also be either parallel or circular, and the domain a periodic channel or an annulus. This shows that laminar free boundary Euler solutions must have Euclidean symmetry.",
+    "summary_zh": "ABSTRACT We study the steady states of the Euler equations on the periodic channel or annulus. We show that if these flows are laminar (layered by closed non‐contractible streamlines which foliate the domain), then they must be either para…",
+    "topic": "Hydrodynamic Stability",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "communications-pure-applied-mathematics",
+    "enrichment_hash": "e569c81675a2a476ce880d6ffcac9e80329ee000a7e8fe523257d655071f5502"
   },
   {
     "id": "arxiv:2612.02164",
@@ -214,6 +361,29 @@
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
     "enrichment_hash": "5cc7000e0aff96ab2d84ac581e319b9800d9dbcbd2c04578b0b7903245ca18d3"
+  },
+  {
+    "id": "arxiv:2611.01004",
+    "title": "Global classical solutions of the repulsive relativistic Vlasov--Poisson system",
+    "authors": "Feimin Huang, Jingpeng Wu, Hang Xiong",
+    "date": "2026-12-03",
+    "discovered_at": "2026-12-03",
+    "submitted_at": "2026-10-31",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2611.01004",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2611.01004",
+    "abstract_en": "Global classical existence for general large data in the three-dimensional repulsive relativistic Vlasov--Poisson system has long been an open problem. We prove that every nonnegative $C_{\\mathrm{b}}^1$ initial datum satisfying $$ f_0(x,p)\\lesssim\\langle x\\rangle^{-a}\\langle p\\rangle^{-b},\\qquad a>1,\\quad b>3, $$ admits a unique global classical solution. No smallness or symmetry is assumed. The result covers data with finite or infinite total mass and kinetic energy, including data whose initial kinetic energy density is infinite at every spatial point. The proof combines three main ingredients: geometric moment interpolation via projected phase-space packing, local energy bounds obtained by particle selection and localization, and a corrected moment--action argument based on nonnegative transverse interactions. The method may have applications to related kinetic models. As an application, the argument also yields global classical solutions of the nonrelativistic system in the same initial class.",
+    "summary_zh": "Global classical existence for general large data in the three-dimensional repulsive relativistic Vlasov--Poisson system has long been an open problem. We prove that every nonnegative $C_{\\mathrm{b}}^1$ initial datum satisfying $$ f_0(x,p)…",
+    "topic": "Kinetic Theory & Hydrodynamic Limits",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "c9cf9ce0970ba43fb48daf1e38f5f25108d2e4c46fc7c596fbf5b7486d06bedd"
   },
   {
     "id": "doi:10.3934/dcds.2026.105574",
@@ -4597,7 +4767,7 @@
     "link": "https://doi.org/10.1137/25m177521x",
     "doi": "10.1137/25m177521x",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6165-6205, December 2026.   Abstract. We consider the Boltzmann equation with random uncertainties arising from the initial data and collision kernel in the whole space, along with its stochastic Galerkin (SG) approximations. By employing Green’s function method, we show that the higher-order derivatives of the solution with respect to the random variable exhibit polynomial decay over time. These results are then applied to analyze the SG method for the SG system and to demonstrate the polynomial decay of the numerical error over time.",
+    "abstract_en": "Abstract.\n                  We consider the Boltzmann equation with random uncertainties arising from the initial data and collision kernel in the whole space, along with its stochastic Galerkin (SG) approximations. By employing Green’s function method, we show that the higher-order derivatives of the solution with respect to the random variable exhibit polynomial decay over time. These results are then applied to analyze the SG method for the SG system and to demonstrate the polynomial decay of the numerical error over time.",
     "summary_zh": "Abstract. We consider the Boltzmann equation with random uncertainties arising from the initial data and collision kernel in the whole space, along with its stochastic Galerkin (SG) approximations. By employing Green’s function method, we…",
     "topic": "Kinetic Theory & Hydrodynamic Limits",
     "topic_tags": [
@@ -4606,7 +4776,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "2090ec74fd15d9ee48f39d2ceda08c09bb28398dec6a195dae2cc770aab3e193"
+    "enrichment_hash": "18ca2fc1a347afa5ee08b0f390a9253ca68ec5f7fc2d29875d70191826ae0a46"
   },
   {
     "id": "doi:10.1007/s00205-026-02265-6",
@@ -4670,17 +4840,18 @@
     "link": "https://arxiv.org/abs/2611.08159",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2611.08159",
-    "abstract_en": "We study the Boltzmann equation for a non-isothermal plane Couette flow in the three-dimensional channel $\\mathbb T_x\\times(-1,1)_y\\times\\mathbb T_z$ for Maxwell molecules. For sufficiently small shear rate and wall temperature perturbations, we construct a unique steady solution near the global Maxwellian. For the corresponding unsteady boundary value problem, we establish the global existence and uniqueness of solutions arising from small perturbations of the steady state, together with their exponential convergence to the steady state as $t\\to\\infty$. A major difficulty in both the steady and unsteady problems is to close the outgoing mass fluxes generated by diffuse reflection. To overcome this difficulty, we develop a new boundary flux transmission framework which, in the slab geometry, yields steady and time-dependent wall flux estimates through the boundary-to-boundary transmission between the two walls. We further extend this framework to damped transport equations with diffuse reflection in general bounded $C^1$ domains, even when the damping coefficient degenerates at large velocities.",
+    "abstract_en": "We consider the Boltzmann equation for non-isothermal plane Couette flow in the three-dimensional channel $\\mathbb T_x\\times(-1,1)_y\\times\\mathbb T_z$, with diffuse reflection and cutoff hard and soft potentials, $-3<γ\\le1$. We develop a new boundary flux transmission framework that reduces the diffuse boundary feedback to closed equations for the outgoing mass fluxes. Strict contraction of the associated boundary-to-boundary transmission operators yields direct representations and estimates for the outgoing mass fluxes in terms of interior sources, boundary sources, and initial data and substantially simplifies the analysis of diffuse reflection. For damped transport equations with diffuse reflection in general bounded $C^1$ domains, we establish this strict contraction property and hence the unique solvability of the boundary flux equations in $L^p$ for $1\\le p\\le\\infty$, even when the damping degenerates at large velocities. For the Couette problem, we construct a unique steady solution near the global Maxwellian when the shear rate and wall temperature perturbations are sufficiently small. We also establish global existence and uniqueness of unsteady solutions for small initial perturbations with polynomial decay in velocity, with exponential decay for $0\\leγ\\le1$ and algebraic decay for $-3<γ<0$.",
     "summary_zh": "We study the Boltzmann equation for a non-isothermal plane Couette flow in the three-dimensional channel $\\mathbb T_x\\times(-1,1)_y\\times\\mathbb T_z$ for Maxwell molecules. For sufficiently small shear rate and wall temperature perturbatio…",
     "topic": "Hydrodynamic Stability",
     "topic_tags": [
       "Couette flow",
-      "global existence"
+      "global existence",
+      "decay"
     ],
     "tags": [],
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
-    "enrichment_hash": "e256630dda554bb13f28cdcc791f4cd4a3ba277a8dec97c583a1aa512a3a3a79"
+    "enrichment_hash": "0363ca9717ece00cd1b357fb0268e2cc61dc9e96462fba3bdee269017582b0bb"
   },
   {
     "id": "arxiv:2611.07999",
@@ -7747,14 +7918,14 @@
     "link": "https://doi.org/10.1137/25m1812737",
     "doi": "10.1137/25m1812737",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5731-5751, October 2026.   Abstract. We study deformations of a genus one Riemann surface and of a second order Abelian differential on the surface which preserve the periods of the differential with respect to a chosen canonical homology basis of the surface. We call these deformations isoperiodic. We derive a second order ordinary differential equation with rational coefficients governing the variations of the position of the unique pole of the differential under the isoperiodic deformations. The obtained equation depends on the order of the pole of the differential. We characterize the solutions of the obtained ordinary differential equations that correspond to the isoperiodic deformations. We apply these results to the theory of genus one solutions to the Boussinesq equation.",
+    "abstract_en": "Abstract.\n                  We study deformations of a genus one Riemann surface and of a second order Abelian differential on the surface which preserve the periods of the differential with respect to a chosen canonical homology basis of the surface. We call these deformations isoperiodic. We derive a second order ordinary differential equation with rational coefficients governing the variations of the position of the unique pole of the differential under the isoperiodic deformations. The obtained equation depends on the order of the pole of the differential. We characterize the solutions of the obtained ordinary differential equations that correspond to the isoperiodic deformations. We apply these results to the theory of genus one solutions to the Boussinesq equation.",
     "summary_zh": "Abstract. We study deformations of a genus one Riemann surface and of a second order Abelian differential on the surface which preserve the periods of the differential with respect to a chosen canonical homology basis of the surface. We ca…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "ba7773051ca688eecec61714bdd5a243f16487f80671644ae899f37ebef4bdf0"
+    "enrichment_hash": "bbeac2c40c34ffb456d26f5b82bb1e844f523e98f511efadd13cbab736323de1"
   },
   {
     "id": "doi:10.1007/s00021-026-01066-x",
@@ -9004,7 +9175,7 @@
     "link": "https://doi.org/10.1137/25m1777025",
     "doi": "10.1137/25m1777025",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5598-5622, October 2026.   Abstract. In this paper, under violation of the Syrovatskij stability condition, we prove the ill-posedness of the well-known Kelvin–Helmholtz problem of incompressible ideal magnetohydrodynamics (MHD) equations. This result underscores the stabilizing role of magnetic fields satisfying the Syrovatskij condition .",
+    "abstract_en": "Abstract.\n                  In this paper, under violation of the Syrovatskij stability condition, we prove the ill-posedness of the well-known Kelvin–Helmholtz problem of incompressible ideal magnetohydrodynamics (MHD) equations. This result underscores the stabilizing role of magnetic fields satisfying the Syrovatskij condition .",
     "summary_zh": "Abstract. In this paper, under violation of the Syrovatskij stability condition, we prove the ill-posedness of the well-known Kelvin–Helmholtz problem of incompressible ideal magnetohydrodynamics (MHD) equations. This result underscores th…",
     "topic": "MHD & Plasma",
     "topic_tags": [
@@ -9013,7 +9184,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "169165abc21bf44aebd5dd456f156f423921fb8fdb1b11a32f1e3790c4ad707b"
+    "enrichment_hash": "552cbee05daec751466411a9ba359af93b0bb865fa2cac07493215061ee80b3e"
   },
   {
     "id": "arxiv:2610.22090",
@@ -11667,8 +11838,8 @@
   },
   {
     "id": "arxiv:2609.39356",
-    "title": "Global dynamics near solitary waves for the generalized Boussinesq equation under even-odd perturbations",
-    "authors": "Xiaoguang Li, Jun Wang",
+    "title": "Global dynamics of even solutions to the generalized Boussinesq equation",
+    "authors": "Xiaoguang Li, Jun Wang, Jian Zhang",
     "date": "2026-10-01",
     "discovered_at": "2026-10-01",
     "submitted_at": "2026-09-30",
@@ -11679,14 +11850,14 @@
     "link": "https://arxiv.org/abs/2609.39356",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2609.39356",
-    "abstract_en": "We study the global dynamics of the generalized Boussinesq equation near standing solitary waves. For even-odd perturbations, Maulen [J. Math. Pures Appl. 177 (2023)] constructed an asymptotically stable center-stable manifold M near the solitary wave Q. We complete this local description by proving that any sufficiently small even-odd perturbation of Q lying outside M either scatters in the energy space as t -> +infinity or blows up in finite time. The proof relies on two main ingredients. First, we classify even-odd solutions with energy below the ground-state energy by identifying two invariant regions, associated with scattering and blow-up, respectively. Second, we establish a one-pass theorem in one dimension: a non-scattering solution cannot re-enter a suitably chosen neighborhood of the solitary wave once it has left that neighborhood. Consequently, the solution remains confined to one of the two invariant regions. Together with the classification above, this yields a dichotomy between scattering and blow-up outside M.",
+    "abstract_en": "We study the generalized good Boussinesq equation with the focusing nonlinearity $|u|^pu$ in the energy space. For $p>6-\\varrho$, where $\\varrho>0$ is a fixed constant, we classify even solutions with energy at most slightly above that of the ground state. In each time direction, the solution either scatters in the energy space, blows up in finite time, or is eventually trapped near a standing wave. All nine ordered pairs of forward and backward behaviors occur for initial data in every neighborhood of the standing wave. In the trapped case the solution enters the corresponding local center-stable or center-unstable manifold. For solutions that are not eventually trapped, it remains to distinguish scattering from finite-time blow-up. The proof of this dichotomy relies on two main ingredients. First, we classify even solutions with energy below the ground-state energy by identifying two invariant regions corresponding to scattering and blow-up. Second, we establish a one-pass theorem in one dimension. Once a solution starting sufficiently close to a standing wave leaves a suitably chosen neighborhood of the standing waves, it cannot return. Its variational sign remains fixed after the first exit. A further compactness and perturbation argument yields scattering in the positive-sign channel, whereas a regularized concavity argument yields finite-time blow-up in the negative-sign channel. Together, these results give a global classification of even solutions in this energy range.",
     "summary_zh": "We study the global dynamics of the generalized Boussinesq equation near standing solitary waves. For even-odd perturbations, Maulen [J. Math. Pures Appl. 177 (2023)] constructed an asymptotically stable center-stable manifold M near the s…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
-    "enrichment_hash": "4e1e89bcd82b0e6a49db1583307164d3c91005a862139ceba8e0719163bc229c"
+    "enrichment_hash": "1537ae99a264d1235e6513123a70172f566886142b66fe572cc0e48b6b98f13b"
   },
   {
     "id": "arxiv:2609.39283",
@@ -13123,14 +13294,14 @@
     "link": "https://doi.org/10.1137/25m1810258",
     "doi": "10.1137/25m1810258",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5258-5273, October 2026.   Abstract. We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations with a free upper boundary that evolves according to the motion of the structure, coupled via the velocity- and stress-matching conditions. Under the natural energy bounds and additional regularity assumptions on the weak solutions, we prove a non-contact property with a uniform separation of the plate from the rigid boundary. The result does not require damping in the plate equation.",
+    "abstract_en": "Abstract.\n                  We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations with a free upper boundary that evolves according to the motion of the structure, coupled via the velocity- and stress-matching conditions. Under the natural energy bounds and additional regularity assumptions on the weak solutions, we prove a non-contact property with a uniform separation of the plate from the rigid boundary. The result does not require damping in the plate equation.",
     "summary_zh": "Abstract. We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations wi…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "d58b9550b7a1e96256f9e558c08adecace609b04094dc6f8f016fdae698540d2"
+    "enrichment_hash": "d207ec474f41d35c67b678e69e26d132f3bf80f58ea5a0c092d8d235b13e5c72"
   },
   {
     "id": "doi:10.1112/jlms.70712",
@@ -18851,14 +19022,14 @@
     "link": "https://doi.org/10.1137/25m1724778",
     "doi": "10.1137/25m1724778",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5154-5217, October 2026.   Abstract. We study the long-time behavior of an elliptic rigid body which is allowed to vertically translate and rotate in a 2-dimensional unbounded channel under the action of a Poiseuille flow at large distances. The motion of the fluid is modeled by the incompressible Navier–Stokes equations, while the motion of the solid is described through Newton’s laws. In addition to the solid inertia and the hydrodynamic forces, we assume that the dynamics of the solid is driven by internal elastic restoring forces but without any structural damping. Through a precise description of the motion of the elliptic body whenever it comes close to the channel boundaries, we prove global-in-time existence of weak solutions. Our second main contribution is a proof of return to equilibrium in the case where the amplitude of the Poiseuille flow is small. To our knowledge, this represents the first long-time analysi",
+    "abstract_en": "Abstract.\n                  We study the long-time behavior of an elliptic rigid body which is allowed to vertically translate and rotate in a 2-dimensional unbounded channel under the action of a Poiseuille flow at large distances. The motion of the fluid is modeled by the incompressible Navier–Stokes equations, while the motion of the solid is described through Newton’s laws. In addition to the solid inertia and the hydrodynamic forces, we assume that the dynamics of the solid is driven by internal elastic restoring forces but without any structural damping. Through a precise description of the motion of the elliptic body whenever it comes close to the channel boundaries, we prove global-in-time existence of weak solutions. Our second main contribution is a proof of return to equilibrium in the case where the amplitude of the Poiseuille flow is small. To our knowledge, this represents the first long-time analysis of fluid-solid interaction problems with a given nontrivial final state.",
     "summary_zh": "Abstract. We study the long-time behavior of an elliptic rigid body which is allowed to vertically translate and rotate in a 2-dimensional unbounded channel under the action of a Poiseuille flow at large distances. The motion of the fluid…",
     "topic": "Hydrodynamic Stability",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "c95a91a40bac9db81ba66a26031558d999ba8416f5138d23f23aa30dc4a6fecf"
+    "enrichment_hash": "40b13bdb92493f222fec9c5bbafd7b28798a07a3d3f0bd288053e544bdebcf4d"
   },
   {
     "id": "title:a006bf42c6ac93fc36bb0a2b",
@@ -19041,14 +19212,14 @@
     "link": "https://doi.org/10.1137/25m1743491",
     "doi": "10.1137/25m1743491",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5012-5048, October 2026.   Abstract. We study blowup solutions of the “bad” Boussinesq equation and prove that a wide range of asymptotic scenarios can happen. For example, for each [math], [math] and [math], we prove that there exist Schwartz class solutions [math] on [math] such that [math] and [math] as [math]. We also prove that for any [math], [math], [math], [math], there exist Schwartz class solutions [math] on [math] such that [math] for each [math] such that [math]; [math] for each [math] such that [math]; and [math] as [math] for each [math] such that [math]. In particular, when [math], this result establishes the existence of wave-breaking solutions, i.e., solutions that remain bounded but whose [math]-derivative blows up in finite time.",
+    "abstract_en": "Abstract.\n                  We study blowup solutions of the “bad” Boussinesq equation and prove that a wide range of asymptotic scenarios can happen. For example, for each [Formula: see text], [Formula: see text] and [Formula: see text], we prove that there exist Schwartz class solutions [Formula: see text] on [Formula: see text] such that [Formula: see text] and [Formula: see text] as [Formula: see text]. We also prove that for any [Formula: see text], [Formula: see text], [Formula: see text], [Formula: see text], there exist Schwartz class solutions [Formula: see text] on [Formula: see text] such that [Formula: see text] for each [Formula: see text] such that [Formula: see text]; [Formula: see text] for each [Formula: see text] such that [Formula: see text]; and [Formula: see text] as [Formula: see text] for each [Formula: see text] such that [Formula: see text]. In particular, when [Formula: see text], this result establishes the existence of wave-breaking solutions, i.e., solutions that remain bounded but whose [Formula: see text]-derivative blows up in finite time.",
     "summary_zh": "Abstract. We study blowup solutions of the “bad” Boussinesq equation and prove that a wide range of asymptotic scenarios can happen. For example, for each [Formula: see text], [Formula: see text] and [Formula: see text], we prove that ther…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "0b200ca4fa9be372a205ccf34c9935d10234709091c9737e8aed679382a3a2ec"
+    "enrichment_hash": "c45b3a89245f65881bb293eef24dd8ee716bf27f9bf6deea855263d898c4da9c"
   },
   {
     "id": "arxiv:2609.17362",
@@ -19398,14 +19569,14 @@
     "link": "https://doi.org/10.1137/25m1805291",
     "doi": "10.1137/25m1805291",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 4990-5011, October 2026.   Abstract. The weak–strong uniqueness of solutions to a broad class of cross-diffusion systems with volume filling is established. In general, the diffusion matrices are neither symmetric nor positive definite. This issue is overcome by assuming that the equations possess a Boltzmann-type entropy structure, which ensures the existence of bounded weak solutions. In this framework, general conditions on the mobility matrix are identified that allow for the proof of the weak–strong uniqueness property by means of the relative entropy method. The core idea consists of analyzing an augmented mobility matrix that is positive definite only on a specific subspace. Several examples that meet the required assumptions are provided, together with a discussion on possible extensions.",
+    "abstract_en": "Abstract.\n                  The weak–strong uniqueness of solutions to a broad class of cross-diffusion systems with volume filling is established. In general, the diffusion matrices are neither symmetric nor positive definite. This issue is overcome by assuming that the equations possess a Boltzmann-type entropy structure, which ensures the existence of bounded weak solutions. In this framework, general conditions on the mobility matrix are identified that allow for the proof of the weak–strong uniqueness property by means of the relative entropy method. The core idea consists of analyzing an augmented mobility matrix that is positive definite only on a specific subspace. Several examples that meet the required assumptions are provided, together with a discussion on possible extensions.",
     "summary_zh": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
     "topic": "Kinetic Theory & Hydrodynamic Limits",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "3c74c412ca473d2ab317473dc2f7e16ce0465a9a8973f2431aa362baa308a34e"
+    "enrichment_hash": "663b58dd885f391bf66f747a6954f3fbdf282c244bc043c52fdc534996c10f18"
   },
   {
     "id": "doi:10.1137/24m1695592",
@@ -19421,7 +19592,7 @@
     "link": "https://doi.org/10.1137/24m1695592",
     "doi": "10.1137/24m1695592",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 4814-4853, October 2026.   Abstract. In this paper we explore the extent to which discretely self-similar (DSS) solutions to the 3D Navier–Stokes equations with rough data almost have the same asymptotics as DSS flows with smoother data. In a previous work [Bradshaw and Phelps, Pure Appl. Anal., 5 (2023), pp. 377–407], we established algebraic spatial decay rates for data in [math] for [math]. The optimal rate occurs when [math] and rates degrade as [math] decreases. In this paper, we show that these solutions can be further decomposed into a term satisfying the optimal [math] decay rate—i.e., have asymptotics like [math]—and a term with the [math] decay rate multiplied by a prefactor which can be taken to be arbitrarily small. This smallness property is new and implies the [math] asymptotics should be understood in a little-o sense. The decay rates in Bradshaw and Phelps break down when [math], in which case spatial asymp",
+    "abstract_en": "Abstract.\n                  In this paper we explore the extent to which discretely self-similar (DSS) solutions to the 3D Navier–Stokes equations with rough data almost have the same asymptotics as DSS flows with smoother data. In a previous work [ Bradshaw and Phelps, Pure Appl. Anal., 5 (2023), pp. 377–407 ], we established algebraic spatial decay rates for data in [Formula: see text] for [Formula: see text]. The optimal rate occurs when [Formula: see text] and rates degrade as [Formula: see text] decreases. In this paper, we show that these solutions can be further decomposed into a term satisfying the optimal [Formula: see text] decay rate—i.e., have asymptotics like [Formula: see text]—and a term with the [Formula: see text] decay rate multiplied by a prefactor which can be taken to be arbitrarily small. This smallness property is new and implies the [Formula: see text] asymptotics should be understood in a little-o sense. The decay rates in Bradshaw and Phelps break down when [Formula: see text], in which case spatial asymptotics have not been explored. The second result of this paper shows that DSS solutions with data in [Formula: see text] can be expanded into a term satisfying the [Formula: see text] decay rate and a term that can be taken to be arbitrarily small in a scaling invariant class. A Besov space version of this result is also included.",
     "summary_zh": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
     "topic": "Navier–Stokes & Viscous Flow",
     "topic_tags": [
@@ -19430,7 +19601,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "236b16150558e2f45d2d0c495aa692dbfe0afe38a2aa5759184a529b818a7b22"
+    "enrichment_hash": "946423a1494a085604489ff13d575a4d45ed162071e1fb0ee0f8757928fbad0f"
   },
   {
     "id": "title:a49e1d211c09a6374830e0e7",
@@ -19540,7 +19711,7 @@
     "link": "https://doi.org/10.1137/25m1772769",
     "doi": "10.1137/25m1772769",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 4723-4771, October 2026.   Abstract. Ferrofluids are a class of materials that exhibit both fluid and magnetic properties. We consider a two-phase diffuse interface model for the dynamics of ferrofluids on a bounded domain. One phase is assumed to be magnetic, the other phase can be magnetic or nonmagnetic. We derive a coupled system of partial differential equations consisting of the incompressible Navier–Stokes equations, an evolution equation for the magnetization, the magnetostatics equations for the magnetic field and the Cahn–Hilliard equations for the evolution of the phase field variable, which are all coupled through various source terms and parameters. In contrast to similar models in the literature, the system in this work formally satisfies an energy balance which remains meaningful even in singular limits such as a limit of zero relaxation time. However, the formal derivation of this balance requires a delicat",
+    "abstract_en": "Abstract.\n                  Ferrofluids are a class of materials that exhibit both fluid and magnetic properties. We consider a two-phase diffuse interface model for the dynamics of ferrofluids on a bounded domain. One phase is assumed to be magnetic, the other phase can be magnetic or nonmagnetic. We derive a coupled system of partial differential equations consisting of the incompressible Navier–Stokes equations, an evolution equation for the magnetization, the magnetostatics equations for the magnetic field and the Cahn–Hilliard equations for the evolution of the phase field variable, which are all coupled through various source terms and parameters. In contrast to similar models in the literature, the system in this work formally satisfies an energy balance which remains meaningful even in singular limits such as a limit of zero relaxation time. However, the formal derivation of this balance requires a delicate cancelation of several highly non-linear terms, making it challenging to ensure similar cancelations for approximating systems. Our first main result is to prove the existence of global weak solutions for our ferrofluid system based on a carefully constructed sequence of approximation steps. Additionally, we also study the relaxation towards the quasi-equilibrium, in which case the magnetization equation degenerates to a linear relation between the magnetic field and the magnetization. As our second main result, we prove the rigorous convergence to this limiting system.",
     "summary_zh": "Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.",
     "topic": "Free Boundary, Water Waves & Multiphase",
     "topic_tags": [
@@ -19549,7 +19720,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "6cfe33b4f2557f68f0ed5ced0440116663f23d5cf43eb89d8251903b5fca2c2e"
+    "enrichment_hash": "24f927fb5685b18b36e6510eefdd443de402ac6f5b70bafbcb467570b42670f0"
   },
   {
     "id": "doi:10.1088/1361-6544/ae9dd9",
