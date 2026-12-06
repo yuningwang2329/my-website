@@ -4299,9 +4299,9 @@
     "submitted_at": "",
     "published_online_at": "",
     "issue_date": "2026",
-    "source": "J. Funct. Anal.",
+    "source": "J. Math. Pures Appl.",
     "source_group": "math-fluid-pde",
-    "link": "https://www.sciencedirect.com/science/article/pii/S0022123626004295?dgcid=rss_sd_all",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0021782426001388?dgcid=rss_sd_all",
     "doi": "",
     "arxiv_url": "",
     "abstract_en": "无摘要提供，请点击原文链接查看。",
@@ -4310,8 +4310,8 @@
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
-    "source_id": "journal-functional-analysis",
-    "enrichment_hash": "a7fbaa9a69e127488d89c1a3918c36c8ef36fa509a2e22e070dc03b205373251"
+    "source_id": "journal-math-pures-appliquees",
+    "enrichment_hash": "485e76b97f2d755902cf46d742fa94445863d87359ce5f6189a4af9aa43551c5"
   },
   {
     "id": "title:90ea63fb4f639d7e0575f934",
