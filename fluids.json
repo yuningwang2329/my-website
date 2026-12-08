@@ -1,5 +1,28 @@
 [
   {
+    "id": "doi:10.1007/s00205-026-02264-7",
+    "title": "Initial Layer for the Boltzmann equation",
+    "authors": "Hung-Wen Kuo, Tai-Ping Liu, Shih-Hsien Yu",
+    "date": "2026-12-08",
+    "discovered_at": "2026-12-08",
+    "submitted_at": "",
+    "published_online_at": "2026-12-08",
+    "issue_date": "2027-02",
+    "source": "Arch. Ration. Mech. Anal.",
+    "source_group": "math-fluid-pde",
+    "link": "https://doi.org/10.1007/s00205-026-02264-7",
+    "doi": "10.1007/s00205-026-02264-7",
+    "arxiv_url": "",
+    "abstract_en": "",
+    "summary_zh": "无摘要内容。",
+    "topic": "Kinetic Theory & Hydrodynamic Limits",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "archive-rational-mechanics-analysis",
+    "enrichment_hash": "b99ea0c69b95a0610b70bd6975873f55656adc8f572b8535487caff1d1308005"
+  },
+  {
     "id": "arxiv:2612.11314",
     "title": "Vorticity observations and quantitative rigidity for quasi-Einstein structures with a negative parameter",
     "authors": "Zhishu Wang",
