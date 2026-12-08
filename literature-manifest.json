@@ -1,32 +1,38 @@
 {
   "schema_version": 1,
-  "generation_id": "03181c21c8afdd1b",
-  "generated_at": "2026-12-07T09:54:50Z",
+  "generation_id": "febaaa85eff3ce11",
+  "generated_at": "2026-12-08T08:37:37Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 868,
-    "archived": 187,
+    "current": 885,
+    "archived": 190,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 29,
-    "failed_ids": []
+    "succeeded": 24,
+    "failed_ids": [
+      "annales-scientifiques-ens",
+      "archive-rational-mechanics-analysis",
+      "calculus-variations-pde",
+      "communications-mathematical-physics",
+      "selecta-mathematica"
+    ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 868,
-    "sha256": "7b5070910654c4a0dd0485f7adfefa5856bd27e1c0d5a805b45828d004910ced",
-    "bytes": 1789237
+    "count": 885,
+    "sha256": "8c01f6eff2bd8e6384cfd1ad22fd71cdb94c487be147edba0dcf7c54ffd7b76c",
+    "bytes": 1827075
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 187,
-      "sha256": "18db5c91647247e297f111d1b67147e82d642ff58181b59e27b9457727ddaa8c",
-      "bytes": 359383
+      "count": 190,
+      "sha256": "a4ed50ec9993e40754191707e0308790bc0acda129f0c0481803afd0d11c6be7",
+      "bytes": 365721
     }
   ]
 }
