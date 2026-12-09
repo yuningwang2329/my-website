@@ -1,36 +1,37 @@
 {
   "schema_version": 1,
-  "generation_id": "d5e78e29f1af04f5",
-  "generated_at": "2026-12-08T11:54:50Z",
+  "generation_id": "e246428d5b70518e",
+  "generated_at": "2026-12-09T05:39:42Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 886,
-    "archived": 190,
+    "current": 881,
+    "archived": 202,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 26,
+    "succeeded": 25,
     "failed_ids": [
-      "jams",
-      "journal-reine-angewandte-mathematik",
-      "publications-math-ihes"
+      "annales-scientifiques-ens",
+      "duke-mathematical-journal",
+      "journal-european-mathematical-society",
+      "journal-reine-angewandte-mathematik"
     ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 886,
-    "sha256": "d7f395bf872745e288a20adee9b5b258901981c6a133bdc3da8906a14f93f229",
-    "bytes": 1827929
+    "count": 881,
+    "sha256": "da290274e74713e434cd66f979db4dd66d3f9144ac9b155e05ee579bd868862b",
+    "bytes": 1810760
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 190,
-      "sha256": "a4ed50ec9993e40754191707e0308790bc0acda129f0c0481803afd0d11c6be7",
-      "bytes": 365721
+      "count": 202,
+      "sha256": "8a555f5d7cd9aaca1d01ab3027457877db6ee6d9ed9ab16f38a7aeb87c99b0cb",
+      "bytes": 396167
     }
   ]
 }
