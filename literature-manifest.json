@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "de9021c285bc4ecd",
-  "generated_at": "2026-12-09T11:44:05Z",
+  "generation_id": "9cb1606a6158f493",
+  "generated_at": "2026-12-09T12:54:12Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,8 +11,10 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 29,
-    "failed_ids": []
+    "succeeded": 28,
+    "failed_ids": [
+      "duke-mathematical-journal"
+    ]
   },
   "current": {
     "path": "fluids.json",
