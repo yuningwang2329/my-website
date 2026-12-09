@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "d725e24dcb380301",
-  "generated_at": "2026-12-09T07:59:07Z",
+  "generation_id": "de9021c285bc4ecd",
+  "generated_at": "2026-12-09T11:44:05Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,25 +11,14 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 19,
-    "failed_ids": [
-      "acta-mathematica",
-      "analysis-pde",
-      "communications-mathematical-physics",
-      "forum-mathematics-pi",
-      "inventiones-mathematicae",
-      "journal-european-mathematical-society",
-      "journal-math-fluid-mechanics",
-      "journal-reine-angewandte-mathematik",
-      "nonlinearity",
-      "selecta-mathematica"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
     "count": 881,
-    "sha256": "21d1dff4add7e1f32235377dffbc64bd73f281d4d53a68686580917deea4aa84",
-    "bytes": 1812522
+    "sha256": "6627e94251b1d70e2cc0c96c077ecf2b54cd8308ca28be81e6f3caaea8269bf9",
+    "bytes": 1812213
   },
   "archives": [
     {
