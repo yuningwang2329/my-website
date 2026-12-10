@@ -1,34 +1,32 @@
 {
   "schema_version": 1,
-  "generation_id": "9cb1606a6158f493",
-  "generated_at": "2026-12-09T12:54:12Z",
+  "generation_id": "1e923241e92c5e15",
+  "generated_at": "2026-12-10T09:30:54Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 881,
-    "archived": 202,
+    "current": 883,
+    "archived": 211,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 28,
-    "failed_ids": [
-      "duke-mathematical-journal"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
-    "count": 881,
-    "sha256": "6627e94251b1d70e2cc0c96c077ecf2b54cd8308ca28be81e6f3caaea8269bf9",
-    "bytes": 1812213
+    "count": 883,
+    "sha256": "c82c82e0932a2668244c5ef3e5c7d9847e96630957549c64bc5f1e43d36dcd9d",
+    "bytes": 1816217
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 202,
-      "sha256": "8a555f5d7cd9aaca1d01ab3027457877db6ee6d9ed9ab16f38a7aeb87c99b0cb",
-      "bytes": 396167
+      "count": 211,
+      "sha256": "4d0fcc48e51bdef3a239e82054a55d716a21df5c9d5b8cec5d00a2ac3575d501",
+      "bytes": 416648
     }
   ]
 }
