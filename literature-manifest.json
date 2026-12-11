@@ -1,35 +1,32 @@
 {
   "schema_version": 1,
-  "generation_id": "36cc13472c78bcbe",
-  "generated_at": "2026-12-10T15:26:09Z",
+  "generation_id": "db4a767f7ecf07c3",
+  "generated_at": "2026-12-11T10:53:50Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 884,
-    "archived": 211,
+    "current": 881,
+    "archived": 219,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 27,
-    "failed_ids": [
-      "annales-henri-poincare-c",
-      "journal-math-fluid-mechanics"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
-    "count": 884,
-    "sha256": "0b034f730d322c5512197e380e04b012515eff8363eeb02f5148352c72865261",
-    "bytes": 1816685
+    "count": 881,
+    "sha256": "ce22f5d4f2d569d903e1e941b19bda21930030aa0c954fbae2567210bd2a79dd",
+    "bytes": 1808782
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 211,
-      "sha256": "753ef8d2f2fae8c968da93ad19efefc693e76a114d1aefab3c38a30e3b9bd0e0",
-      "bytes": 416641
+      "count": 219,
+      "sha256": "5fe22ed939974ada691c346b51663037dadc55ccbac0931554662e8b514ef83e",
+      "bytes": 434230
     }
   ]
 }
