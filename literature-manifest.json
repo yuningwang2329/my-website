@@ -1,34 +1,32 @@
 {
   "schema_version": 1,
-  "generation_id": "c48bd6e909004168",
-  "generated_at": "2026-12-12T14:56:04Z",
+  "generation_id": "e66e11d81e2d9fad",
+  "generated_at": "2026-12-12T15:39:27Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 878,
+    "current": 877,
     "archived": 223,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 28,
-    "failed_ids": [
-      "archive-rational-mechanics-analysis"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
-    "count": 878,
-    "sha256": "dc9b05931f3aa7b2386a4b932d40b73f7324aea801382610b980e91b6da1cb3c",
-    "bytes": 1806138
+    "count": 877,
+    "sha256": "06f116c8471927cbd89a516227b5018347f65bc87da990ef09e9a89e12108aa9",
+    "bytes": 1804589
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
       "count": 223,
-      "sha256": "2555d09af8dc4027320d86cb6090d0be0b386a29fbbf10b4a1a726d55260387a",
-      "bytes": 438316
+      "sha256": "55543617050361475517e0804646033637b2144035e8c2e24404160562717667",
+      "bytes": 438309
     }
   ]
 }
