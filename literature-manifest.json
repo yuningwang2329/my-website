@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "441c6c6d8452c16b",
-  "generated_at": "2026-12-14T14:34:32Z",
+  "generation_id": "820878df6c06a4f2",
+  "generated_at": "2026-12-14T15:47:26Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,22 +11,26 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 29,
-    "failed_ids": []
+    "succeeded": 26,
+    "failed_ids": [
+      "communications-pure-applied-mathematics",
+      "journal-london-mathematical-society",
+      "proceedings-london-mathematical-society"
+    ]
   },
   "current": {
     "path": "fluids.json",
     "count": 877,
-    "sha256": "95552a087754a3d997e4e0d921ea3a6d03ddf65a5ab1c6927597720bfa55fdab",
-    "bytes": 1808354
+    "sha256": "14303104d53ba909f7e962e7a9171c71f94d0ef98018d98b3236f9eb8a645207",
+    "bytes": 1808274
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
       "count": 227,
-      "sha256": "f80d78689c76858a84a3969da2ce01223ed99371b4773f9ec47e3c180169bcc6",
-      "bytes": 444177
+      "sha256": "255f15958309884da7761f7192bb4328a9c7bf0efdb7ca8f80c5801f1dce5194",
+      "bytes": 444184
     }
   ]
 }
