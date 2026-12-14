@@ -4003,14 +4003,14 @@
     "link": "https://doi.org/10.1137/25m1730120",
     "doi": "10.1137/25m1730120",
     "arxiv_url": "",
-    "abstract_en": "Abstract.\n                  In this paper we prove the existence of global weak dissipative martingale solutions for a one-dimensional compressible fluid model with capillarity and density dependent viscosity, driven by random initial data and a stochastic forcing term. These solutions are weak in both PDEs and Probability sense and may have vacuum regions. The proof relies on the construction of an approximating system which provides extra dissipation properties and the convergence is based on an appropriate truncation of the velocity field in the momentum equation and a stochastic compactness argument.",
+    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6365-6399, December 2026.   Abstract. In this paper we prove the existence of global weak dissipative martingale solutions for a one-dimensional compressible fluid model with capillarity and density dependent viscosity, driven by random initial data and a stochastic forcing term. These solutions are weak in both PDEs and Probability sense and may have vacuum regions. The proof relies on the construction of an approximating system which provides extra dissipation properties and the convergence is based on an appropriate truncation of the velocity field in the momentum equation and a stochastic compactness argument.",
     "summary_zh": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6365-6399, December 2026. Abstract. In this paper we prove the existence of global weak dissipative martingale solutions for a one-dimensional compressible fluid model with ca…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "706e23746420e30818da5d35e2a7a9125aaaf32c199b8ee9049e60004ef6de15"
+    "enrichment_hash": "52c7ac84d2e3c78ad8e53e8234590fdb2a1e5dbb5097dd36470b916365a03688"
   },
   {
     "id": "doi:10.1007/s00021-026-01073-y",
@@ -10794,14 +10794,14 @@
     "link": "https://doi.org/10.1137/25m1793870",
     "doi": "10.1137/25m1793870",
     "arxiv_url": "",
-    "abstract_en": "Abstract.\n                  We establish local-in-time existence for the Euler equations on a bounded domain with space-time dependent variable coefficients, given initial data [Formula: see text] under the optimal regularity condition [Formula: see text]. In the case [Formula: see text], we further prove a Beale–Kato–Majda-type criterion that relates blowup in the [Formula: see text] norm to the [Formula: see text] norm of the variable vorticity.",
+    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5623-5651, October 2026.   Abstract. We establish local-in-time existence for the Euler equations on a bounded domain with space-time dependent variable coefficients, given initial data [math] under the optimal regularity condition [math]. In the case [math], we further prove a Beale–Kato–Majda-type criterion that relates blowup in the [math] norm to the [math] norm of the variable vorticity.",
     "summary_zh": "Abstract. We establish local-in-time existence for the Euler equations on a bounded domain with space-time dependent variable coefficients, given initial data [Formula: see text] under the optimal regularity condition [Formula: see text].…",
     "topic": "Euler, Vorticity & Inviscid Flow",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "214580462ca14227c4aff3200965881f5da7148f5a1be1040a5ecf51758a5b1b"
+    "enrichment_hash": "99d15684d0b96ef41f774297db612d77e299672ee448872fa71d9ed4920b4588"
   },
   {
     "id": "doi:10.1137/25m1777025",
@@ -11633,19 +11633,19 @@
   },
   {
     "id": "arxiv:2610.13618",
-    "title": "Global Existence of Strong and Weak Solutions to the 2D Compressible Navier-Stokes-Poisson System in Bounded Domains with Large Data and Vacuum",
-    "authors": "Yingzhi Du, Huijiang ZHAO",
+    "title": "Global existence of strong and weak solutions to the 2D compressible Navier-Stokes-Poisson system in bounded domains with large data and vacuum",
+    "authors": "Yingzhi Du, Huijiang Zhao",
     "date": "2026-10-12",
     "discovered_at": "2026-10-12",
     "submitted_at": "2026-10-09",
     "published_online_at": "",
-    "issue_date": "2026",
+    "issue_date": "2027-03",
     "source": "J. Differ. Equ.",
     "source_group": "math-fluid-pde",
     "link": "https://arxiv.org/abs/2610.13618",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.13618",
-    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum. The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative Lp estimates for the density. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates with elliptic estimates for the Poisson equation yield a uniform-in-time upper bound for the density and allow us to close the a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
+    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum when the shear viscosity is a positive constant and the bulk one proportional to a power of the density with the power bigger than 4/3.   The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative $L^p$ estimates for the density by means of a Neumann duality argument together with a harmonic correction generated by the Navier-slip boundary condition. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates, combined with elliptic estimates for the Poisson equation, yield a uniform-in-time upper bound for the density and allow us to close the higher-order a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
     "summary_zh": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence o…",
     "topic": "Other",
     "topic_tags": [
@@ -11654,7 +11654,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "journal-differential-equations",
-    "enrichment_hash": "3b4f0dd88908e357e80123ed5b31191a2fcc05c6df9c0d3da192ff171b6b1d95"
+    "enrichment_hash": "2b34ac535a985346fa7a5365915c32b2d89560e0d37a8e50031e91b14bc4d1e1"
   },
   {
     "id": "arxiv:2610.13613",
