@@ -1,18 +1,19 @@
 {
   "schema_version": 1,
-  "generation_id": "820878df6c06a4f2",
-  "generated_at": "2026-12-14T15:47:26Z",
+  "generation_id": "b56cbd384e26f6cd",
+  "generated_at": "2026-12-15T17:03:53Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 877,
-    "archived": 227,
+    "current": 866,
+    "archived": 239,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 26,
+    "succeeded": 25,
     "failed_ids": [
+      "arxiv-math-ap",
       "communications-pure-applied-mathematics",
       "journal-london-mathematical-society",
       "proceedings-london-mathematical-society"
@@ -20,17 +21,17 @@
   },
   "current": {
     "path": "fluids.json",
-    "count": 877,
-    "sha256": "14303104d53ba909f7e962e7a9171c71f94d0ef98018d98b3236f9eb8a645207",
-    "bytes": 1808274
+    "count": 866,
+    "sha256": "0558d376748ad8c8e6005deebe88d8c4469a102d2f22add74a018dcf2a78406c",
+    "bytes": 1784919
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 227,
-      "sha256": "255f15958309884da7761f7192bb4328a9c7bf0efdb7ca8f80c5801f1dce5194",
-      "bytes": 444184
+      "count": 239,
+      "sha256": "21de939238353c6d6ce12ba7ab2059dc1aa7a6f36afe49a0025c2073896755ef",
+      "bytes": 468703
     }
   ]
 }
