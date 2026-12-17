@@ -1,5 +1,51 @@
 [
   {
+    "id": "arxiv:2612.27118",
+    "title": "A Sharp Viscosity Threshold for Three-Dimensional Radial Compressible Flow with $H^3$ Data",
+    "authors": "Kexin Li, Yuhang Wu",
+    "date": "2026-12-17",
+    "discovered_at": "2026-12-17",
+    "submitted_at": "2026-12-16",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.27118",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.27118",
+    "abstract_en": "The three-dimensional compressible Navier--Stokes equations are studied for large radial data in a ball with no-slip boundary conditions and in the whole space with positive far-field density. For the pressure law $P=κρ^γ$ with $κ>0$, we consider viscosities $μ=aρ^α$ and $λ=bρ^α$, $2/3\\leα\\le1$. We allow all coefficients satisfying the physical conditions $a>0$ and $2a+3b\\ge0$, without imposing the Bresch--Desjardins relation. For compatible radial $H^3$ data with initial density bounded away from zero, we identify the same sharp threshold $f(α)$ for the ratio $b/a$ on both domains. If $b/a>f(α)$, then for every $γ\\ge1$ there exist such data for which vacuum forms at the centre in finite time. Conversely, if $b/a\\le f(α)$ and $1\\leγ\\le6α-3$, every such initial state generates a unique global positive strong solution in the radial class. The density stays uniformly bounded above and away from zero, and the solution converges to equilibrium in $H^3$, exponentially on the ball.",
+    "summary_zh": "The three-dimensional compressible Navier--Stokes equations are studied for large radial data in a ball with no-slip boundary conditions and in the whole space with positive far-field density. For the pressure law $P=κρ^γ$ with $κ>0$, we c…",
+    "topic": "Other",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "bef1acabb7e5b495783bb5a8d968911d07c5b966266164de79d9a203414db7e0"
+  },
+  {
+    "id": "arxiv:2612.26881",
+    "title": "Acoustic focusing and endpoint norm inflation for the three-dimensional irrotational isentropic Euler equations",
+    "authors": "Wenjie Deng, Kerun Shao",
+    "date": "2026-12-17",
+    "discovered_at": "2026-12-17",
+    "submitted_at": "2026-12-16",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.26881",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.26881",
+    "abstract_en": "We prove $H^2$ ill-posedness at the rest state for the three-dimensional irrotational isentropic Euler equations under a generalized polytropic pressure law. Norm inflation is realized by a sequence of classical solutions for which the H2 distance to the rest state tends to zero initially and diverges at observation times tending to zero. The construction uses wave packets at multiple scales, transported along the acoustic Hamiltonian flow. Transverse focusing enhances the cumulative longitudinal compression, and a final packet converts the frequency growth into an $H^2$ lower bound.",
+    "summary_zh": "We prove $H^2$ ill-posedness at the rest state for the three-dimensional irrotational isentropic Euler equations under a generalized polytropic pressure law. Norm inflation is realized by a sequence of classical solutions for which the H2…",
+    "topic": "Euler, Vorticity & Inviscid Flow",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "16cec5d46e1274c16ce496e7c3c21b361a3cbc21b4306a3f9a5c2a86a54a5c73"
+  },
+  {
     "id": "arxiv:2612.26355",
     "title": "Uniform-in-time propagation of chaos for the three-dimensional repulsive Vlasov--Poisson--Fokker--Planck system",
     "authors": "Ning Jiang, Zhengyang Qiao, Juntao Wu, Jiangwei Zhang",
@@ -12506,9 +12552,9 @@
     "link": "https://arxiv.org/abs/2610.16436",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.16436",
-    "abstract_en": "We study absorption at the origin in radial pressureless Euler flow in $\\mathbb{R}^n$, $n\\geq2$. For rotation-invariant nonnegative locally finite initial mass and bounded radial initial velocity vanishing at the origin, we prove global existence and uniqueness in a full-space radial entropy class with a one-sided Lipschitz bound and an initial kinetic-energy trace. Absorption is permanent, including retention of any initial origin atom.   For finite positive mass with finite second moment, a Lagrangian projection representation characterizes the absorbed mass and its left limits at positive times through extreme minimizers of a free-position primitive. We derive a radial scalar momentum balance with a nonnegative Stieltjes boundary impulse measure. The minimum value of the same primitive yields a weighted Stieltjes identity equating accumulated time-weighted impulse with the integral of initial radii over absorbed labels, valid also for jumps and singular continuous absorption; the boundary impulse measure and the absorption measure are mutually absolutely continuous on $(0,\\infty)$.   For such finite-mass data with common total mass, strong $L^2$ convergence of initial quantiles and Lagrangian velocities, together with convergence of initial origin masses, yields convergence of absorbed mass at continuity times of the limiting absorption and local weak convergence of absorption measures on $(0,\\infty)$. Finally, even with a fixed smooth initial radial probability density, every probability measure compactly supported in $(0,\\infty)$ can be realized as the absorption measure by choosing a bounded radial initial velocity; in particular, purely singular continuous absorption occurs.",
+    "abstract_en": "We study the absorption of mass at the origin for the multi-dimensional pressureless Euler system under radial symmetry. For locally finite initial mass and a bounded radial initial velocity vanishing at the origin, we prove the global existence and uniqueness of the radial entropy solution and show that absorption is permanent. For finite positive mass with a finite second moment, the extreme minimizers of the primitive of the free radial position determine the absorbed mass and its jumps. The minimum value determines the boundary impulse. At fixed total mass, the absorbed mass is stable at continuity times under mean-square perturbations in mass coordinates, provided the initial mass at the origin converges. The absorption measures then converge locally weakly. With a fixed smooth radial probability density, we realize any compactly supported probability law on the positive time axis as the absorption measure by varying the bounded Borel initial velocity.",
     "summary_zh": "We study absorption at the origin in radial pressureless Euler flow in $\\mathbb{R}^n$, $n\\geq2$. For rotation-invariant nonnegative locally finite initial mass and bounded radial initial velocity vanishing at the origin, we prove global ex…",
-    "topic": "Kinetic Theory & Hydrodynamic Limits",
+    "topic": "Other",
     "topic_tags": [
       "stability",
       "global existence"
@@ -12516,7 +12562,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
-    "enrichment_hash": "853706444f0df12ca7462676c34981956a914902da8924aabd87ec27b051e78e"
+    "enrichment_hash": "f423ae64188e53a2af27c572e52dcf9217a647edf16c6e76c1e99e16774fe0b9"
   },
   {
     "id": "arxiv:2610.16381",
@@ -12837,19 +12883,19 @@
   },
   {
     "id": "arxiv:2610.13618",
-    "title": "Global Existence of Strong and Weak Solutions to the 2D Compressible Navier-Stokes-Poisson System in Bounded Domains with Large Data and Vacuum",
-    "authors": "Yingzhi Du, Huijiang ZHAO",
+    "title": "Global existence of strong and weak solutions to the 2D compressible Navier-Stokes-Poisson system in bounded domains with large data and vacuum",
+    "authors": "Yingzhi Du, Huijiang Zhao",
     "date": "2026-10-12",
     "discovered_at": "2026-10-12",
     "submitted_at": "2026-10-09",
     "published_online_at": "",
-    "issue_date": "2026",
+    "issue_date": "2027-03",
     "source": "J. Differ. Equ.",
     "source_group": "math-fluid-pde",
     "link": "https://arxiv.org/abs/2610.13618",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.13618",
-    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum. The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative Lp estimates for the density. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates with elliptic estimates for the Poisson equation yield a uniform-in-time upper bound for the density and allow us to close the a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
+    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum when the shear viscosity is a positive constant and the bulk one proportional to a power of the density with the power bigger than 4/3.   The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative $L^p$ estimates for the density by means of a Neumann duality argument together with a harmonic correction generated by the Navier-slip boundary condition. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates, combined with elliptic estimates for the Poisson equation, yield a uniform-in-time upper bound for the density and allow us to close the higher-order a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
     "summary_zh": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence o…",
     "topic": "Other",
     "topic_tags": [
@@ -12858,7 +12904,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "journal-differential-equations",
-    "enrichment_hash": "3b4f0dd88908e357e80123ed5b31191a2fcc05c6df9c0d3da192ff171b6b1d95"
+    "enrichment_hash": "2b34ac535a985346fa7a5365915c32b2d89560e0d37a8e50031e91b14bc4d1e1"
   },
   {
     "id": "arxiv:2610.13613",
