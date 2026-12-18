@@ -1,5 +1,203 @@
 [
   {
+    "id": "arxiv:2612.28779",
+    "title": "Improved existence time for nonlinear dispersive equations and systems",
+    "authors": "Benjamin Melinand, Nadia Skoglund Taki",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.28779",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.28779",
+    "abstract_en": "We show how to enhance the existence time of many shallow water asymptotic models beyond the hyperbolic timescale. To do so we use tame energy estimates together with standard Strichartz estimates. We consider a shallow water regime where two small parameters are involved: the shallowness parameter μ and the nonlinearity parameter ε. For many one dimensional scalar models we prove a lifespan of order μ^(1/3) ε^(-4/3). Then we study a class of fully symmetric abcd Boussinesq systems and obtain in the two dimensional case and most favorable case, a lifespan of order max(ε^(-4/3),μ^(1/2) ε^(-2) log^(-1)(μ^(1/2) ε^(-2)). Finally we study the two dimensional classical Boussinesq system.",
+    "summary_zh": "We show how to enhance the existence time of many shallow water asymptotic models beyond the hyperbolic timescale. To do so we use tame energy estimates together with standard Strichartz estimates. We consider a shallow water regime where…",
+    "topic": "Other",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "050c8a2bf2da5f5d554ef8f61fa211ee22b5d59042be9398f581c5e7577ff75b"
+  },
+  {
+    "id": "arxiv:2612.28454",
+    "title": "Sedimenting particle sheets in Stokes flow",
+    "authors": "Xingyu Li",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.28454",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.28454",
+    "abstract_en": "We study a sheet of small heavy particles settling in a viscous fluid. The sheet is modeled by an interface which carries a surface mass density and moves with the Stokes single layer of its own weight. We prove that this model is locally well-posed in Sobolev spaces for data of arbitrary size and that the flat sheet is nonlinearly unstable: every wavelength grows at the rate $g|m_0|/(4μ)$, which is the long-wave limit of Crowley's rate for a falling lattice. We derive the model from point forces on a lattice of spacing $h$ and, using a periodic method of reflections, from rigid spheres of radius $a\\leδ_0 h$ in Stokes flow, and we show that the particles stay within $O(h)$ of the sheet on the whole interval of existence. We also prove that the flat lattice of identical particles is unstable at the continuum rate for every smooth perturbation outside the stable subspace whose amplitude exceeds $\\exp(-h^{-c})$.",
+    "summary_zh": "We study a sheet of small heavy particles settling in a viscous fluid. The sheet is modeled by an interface which carries a surface mass density and moves with the Stokes single layer of its own weight. We prove that this model is locally…",
+    "topic": "Free Boundary, Water Waves & Multiphase",
+    "topic_tags": [
+      "well-posedness"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "61eb96b8ec924a8e4b36ccbdf62acba859aa790e33e8181c3bf2718b32d6ac65"
+  },
+  {
+    "id": "arxiv:2612.28400",
+    "title": "Global Existence and the Long-Wave Limit for Navier--Stokes Films with Order-One Thickness Variations",
+    "authors": "Hang Yu",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.28400",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.28400",
+    "abstract_en": "We prove global existence and justify the thin-film limit for two-dimensional periodic Navier--Stokes films driven solely by surface tension over a no-slip bottom. For sufficiently small aspect ratio $\\varepsilon$, the initial thickness may vary by an amount comparable to its mean. Our assumptions keep the initial kinetic energy small on the natural scale of the surface energy while allowing initial velocities far above the lubrication scale.   As $\\varepsilon\\to0$, the velocity rescaled by the characteristic lubrication speed converges in $L_Y^2H_X^2$ to the transported leading-order lubrication profile, uniformly for all times after a fast viscous initial layer. On the slow capillary time scale, the film thickness differs from the solution of the thin-film equation with the same initial thickness by $O(\\varepsilon^2)$ in $H^3$, uniformly for all time, including the initial layer. For compatible data, we also prove global strong regularity and exponential convergence to a flat film at rest.",
+    "summary_zh": "We prove global existence and justify the thin-film limit for two-dimensional periodic Navier--Stokes films driven solely by surface tension over a no-slip bottom. For sufficiently small aspect ratio $\\varepsilon$, the initial thickness ma…",
+    "topic": "Free Boundary, Water Waves & Multiphase",
+    "topic_tags": [
+      "global existence"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "47c67a86d5f730f9616ce598bb66a35e619f0ac3d91db5c878b8da0d565e3f16"
+  },
+  {
+    "id": "arxiv:2612.28279",
+    "title": "Large-data global strong solutions to the multidimensional compressible Navier--Stokes--Korteweg equations with degenerate viscosity and far-field vacuum",
+    "authors": "Yongteng Gu, Xiangdi Huang, Muxi Lei",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.28279",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.28279",
+    "abstract_en": "This paper studies the Cauchy problem for the compressible Navier--Stokes--Korteweg equations in two and three spatial dimensions, and proves the existence and uniqueness of global strong solutions for arbitrarily large initial data in the far-field vacuum case, without any symmetry assumptions. The viscosity coefficient is proportional to \\(ρ^α\\), and the pressure satisfies \\(P(ρ)=ρ^γ\\). For a given positive density profile \\(Ω\\) with suitable algebraic decay, we assume that the initial data satisfy \\(ρ_0>0\\), \\(ρ_0^{α-1}-Ω^{α-1}\\in H^3\\), and \\(u_0\\in H^2\\).   When \\(ν=\\varepsilon>0\\), the two-dimensional case allows \\(1/2<α<1\\) and \\(γ\\ge1\\), while the three-dimensional case allows \\(α_\\dagger<α<1\\) and \\(1\\leγ\\le6α-3\\), where \\(α_\\dagger=0.67816268\\ldots\\). When \\(ν>\\varepsilon>0\\), we also give an explicit admissible range for the parameter ratio \\(ν/\\varepsilon\\).   The main difficulty lies in the fact that the diffusion coefficient \\(ρ^{α-1}\\) tends to infinity at spatial infinity. By combining joint moment estimates with local estimates on diffusion scales, we prove that on any finite time interval the density remains comparable from both sides to the initial density, and that the velocity \\(u\\) and \\(\\nablaρ^{α-1}\\) remain uniformly bounded. In addition, we give an explicit far-field acceleration \\(G_Ω\\) such that, even though the velocity itself need not be square integrable, we still have \\(u-tG_Ω\\in C([0,T];H^2)\\cap L^2(0,T;H^3)\\).",
+    "summary_zh": "This paper studies the Cauchy problem for the compressible Navier--Stokes--Korteweg equations in two and three spatial dimensions, and proves the existence and uniqueness of global strong solutions for arbitrarily large initial data in the…",
+    "topic": "Other",
+    "topic_tags": [
+      "decay"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "c7a0a1149aa0b292e5e1bcec430646c96e7b26da0a35db7b90a21a496e9fe5f3"
+  },
+  {
+    "id": "arxiv:2612.28194",
+    "title": "Stability threshold for 2D MHD Couette flow in a finite channel with Navier-slip boundary conditions",
+    "authors": "Tao Liang, Jiahong Wu, Xiaoping Zhai",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.28194",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.28194",
+    "abstract_en": "We study the nonlinear stability of the Couette flow with zero background magnetic field for the two-dimensional incompressible MHD equations in $\\mathbb T\\times[-1,1]$, subject to homogeneous Navier-slip boundary conditions on the velocity perturbation and perfectly conducting conditions on the magnetic field. For $m > 2/3$ and common viscosity and magnetic diffusivity $ν\\in (0,1]$, we prove global stability under the smallness condition \\begin{align*} &\\|(ω_{\\mathrm{in}},j_{\\mathrm{in}})\\|_{\\mathcal H_ν^m} +ν^{-2/3}\\big\\||\\partial_x|^{2/3}φ_{\\mathrm{in},\\neq}\\big\\|_{\\mathcal H_ν^m} +ν^{-1/3}\\|\\partial_yφ_{\\mathrm{in},0}\\|_{L_y^2} \\leq \\varepsilonν^{1/2}, \\end{align*} for compatible data with zero horizontal flux. Moreover, the nonzero horizontal modes decay at the enhanced-dissipation rate $e^{-δ_0ν^{1/3}t}$ and satisfy space--time inviscid damping estimates, whereas the horizontal averages decay at the diffusive rate $e^{-δ_0νt}$. The weight on the nonzero modes of the magnetic potential accounts for the transient amplification of the current by the background shear.",
+    "summary_zh": "We study the nonlinear stability of the Couette flow with zero background magnetic field for the two-dimensional incompressible MHD equations in $\\mathbb T\\times[-1,1]$, subject to homogeneous Navier-slip boundary conditions on the velocit…",
+    "topic": "Hydrodynamic Stability",
+    "topic_tags": [
+      "stability",
+      "Couette flow",
+      "decay"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "818964f900a3ecf09af81da4549e6454d947a049f0697f92ef499cfa8536b834"
+  },
+  {
+    "id": "arxiv:2612.28009",
+    "title": "A heteroclinic connection in Taylor--Green flow from a planar saddle to a stable nonplanar cycle",
+    "authors": "Bowen Zhao",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.28009",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.28009",
+    "abstract_en": "One proposed description of turbulence is that a trajectory visits a succession of unstable periodic orbits. How much of the subsequent flow can one predict from a single visit? We study one passage in the Navier--Stokes equations on the three-torus with steady planar Taylor--Green forcing at viscosity $1/4$. We give a computer-assisted proof of a heteroclinic orbit from a planar periodic saddle to a nonplanar periodic solution that attracts nearby fields modulo time and vertical translation. The connection leaves along a balanced combination of two modes in the first vertical harmonic. Its root mean square deviation from its vertical average exceeds the entire range of the attracting cycle at time $105$ and falls below that range at time $120$, with the time origin fixed by the backward asymptotics. A moving quadratic form built from $32$ approximate adjoint fields controls the error over a comparison path of length $312$. For a different, pure polarization, at least $9/16$ of a period is excluded as a first-exit phase in the small-threshold limit. At this relatively low Reynolds number the passage ends in capture. Whether such predictions extend to sustained turbulence at high Reynolds numbers remains open.",
+    "summary_zh": "One proposed description of turbulence is that a trajectory visits a succession of unstable periodic orbits. How much of the subsequent flow can one predict from a single visit? We study one passage in the Navier--Stokes equations on the t…",
+    "topic": "Hydrodynamic Stability",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "7004352843606999e022421114a7cd8010610a33f8f79c7435f209c98a875611"
+  },
+  {
+    "id": "arxiv:2612.27886",
+    "title": "On the inelastic Boltzmann system for a binary mixture and its quasi-elastic limit",
+    "authors": "Lijing Cui, Seung-Yeal Ha, Linjie Xiong",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.27886",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.27886",
+    "abstract_en": "We study global classical solutions and the quasi-elastic limit for the spatially inhomogeneous inelastic Boltzmann system describing a binary mixture of hard spheres with an impact-velocity-dependent restitution coefficient. Building on the near-vacuum theory of Ha and Noh, we dispense with the additional technical integrability assumption used in their construction of mild solutions and establish global existence, uniqueness, and nonnegativity of classical solutions for nonnegative initial data that are sufficiently small in a Maxwellian-weighted ${\\mathcal C}^1$-norm. The key estimate retains the dissipative Gaussian factor in the gain operator and uses the restitution map to control its angular integral. Combining this estimate with first-order bounds for the transport profiles yields a fixed-point argument in Maxwellian-weighted ${\\mathcal C}^1$-spaces. Under an additional small-impact assumption on the restitution law, we further consider the scaled family $e_λ(r)=e(λr)$ and obtain solution bounds and a smallness threshold independent of $λ\\in(0,1]$. As $λ\\to0$, the inelastic solutions converge locally uniformly in time, space, and velocity to the unique solution of the corresponding elastic system in the same near-vacuum class.",
+    "summary_zh": "We study global classical solutions and the quasi-elastic limit for the spatially inhomogeneous inelastic Boltzmann system describing a binary mixture of hard spheres with an impact-velocity-dependent restitution coefficient. Building on t…",
+    "topic": "Kinetic Theory & Hydrodynamic Limits",
+    "topic_tags": [
+      "global existence"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "282a6fd53d63f2e7da750ecfe0b7dce2034f14a859cf0233e7898e42faf21517"
+  },
+  {
+    "id": "arxiv:2612.27879",
+    "title": "Vanishing dissipation limit of planar contact discontinuities for the Navier-Stokes-Fourier system in $\\mathbb{R}^3$",
+    "authors": "Guiqiong Gong, Lin He, Lingjun Liu, Shu Wang",
+    "date": "2026-12-18",
+    "discovered_at": "2026-12-18",
+    "submitted_at": "2026-12-17",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.27879",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.27879",
+    "abstract_en": "We prove the vanishing dissipation limit of global strong solutions to the compressible Navier-Stokes-Fourier system in $\\mathbb{R}^3$ toward a small planar Euler contact discontinuity as viscosity and heat conductivity vanish at the same rate $\\eps\\rightarrow 0$. The initial data consist of a smooth planar contact layer plus a three-dimensional perturbation that is small in the rescaled $H^4(\\mathbb{R}^3)$ norm, without any $L^1$ integrability or zero excess mass condition. Using the whole-space stability estimates, we determine the sharp two-sided time window governing the limit: uniform convergence to the nonlinear diffusion profile $V^\\eps$ holds on $[h_\\eps,\\infty)\\times\\mathbb{R}^3$ if and only if $h_\\eps/\\eps \\to \\infty$. Under the lower-time condition $\\eps T_\\eps \\to 0$, for each fixed $d>0$, uniform convergence to the Euler step $U^C$ on $[h_\\eps, T_\\eps]\\times\\{|x_1| \\ge d\\}$ holds. We also compute the exact leading local $L^p$ error ($1 \\le p < \\infty$) on bounded cylinders symmetric about the contact plane, uniformly on intervals $[h, T_\\eps]$ with fixed $h>0$ and $\\eps T_\\eps\\to0$. We also identify the leading entropy production, proportional to $\\sqrt{\\eps/t}$ per unit area of the contact plane, and its order-$\\eps$ correction from the initial entropy excess and a nonzero normal dipole.",
+    "summary_zh": "We prove the vanishing dissipation limit of global strong solutions to the compressible Navier-Stokes-Fourier system in $\\mathbb{R}^3$ toward a small planar Euler contact discontinuity as viscosity and heat conductivity vanish at the same…",
+    "topic": "Other",
+    "topic_tags": [
+      "stability"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "1ea6e6615fb230580ede3ed3e9c6db49be51a7663a83e9246684cba43c8bac55"
+  },
+  {
     "id": "arxiv:2612.27799",
     "title": "Linear dynamics of Compressible MHD near Couette Flow: Inviscid Damping and Enhanced Dissipation in 2D and 3D",
     "authors": "Tao Liang, Jiahong Wu, Xiaoping Zhai",
@@ -172,7 +370,7 @@
   },
   {
     "id": "arxiv:2612.26286",
-    "title": "Global Well-Posedness for the Degenerate Compressible Navier-Stokes Equations with Large Data of Spherical Symmetry",
+    "title": "Global Regular Solutions and Inviscid Limit for the Multidimensional Degenerate Compressible Navier-Stokes Equations with Large Initial Mass",
     "authors": "Didier Bresch, Jiawen Zhang, Shengguo Zhu",
     "date": "2026-12-17",
     "discovered_at": "2026-12-17",
@@ -186,15 +384,14 @@
     "arxiv_url": "https://arxiv.org/abs/2612.26286",
     "abstract_en": "We study the Cauchy problem for the barotropic compressible Navier-Stokes equations with degenerate viscosity coefficients as in the shallow water equations in spatial dimensions $n=2,3$. When vacuum occurs, the momentum equations degenerate in both time evolution and spatial dissipation, making it difficult to maintain the smoothing mechanism and propagate regularity of the fluid velocity globally in time. For positive finite-mass density profiles prepared on a mass-preserving long-wave scale and for velocities generated by expanding solutions of the Burgers equation, we prove the global existence and uniqueness of regular solutions with far-field vacuum when the adiabatic exponent $γ>1+\\frac{1}{n}$. The initial density is obtained by spreading a prescribed mass, however large, over a sufficiently large spatial scale. By combining estimates for the effective velocity with a div-curl energy structure, we establish global-in-time energy estimates that are uniform in the viscosity strength $ν\\in(0,1]$. These uniform estimates further imply that the regular solutions of the compressible Navier-Stokes equations converge strongly, with conserved total mass, to those of the compressible Euler equations on every finite time interval as $ν\\to 0$.",
     "summary_zh": "We study the Cauchy problem for the barotropic compressible Navier-Stokes equations with degenerate viscosity coefficients as in the shallow water equations in spatial dimensions $n=2,3$. When vacuum occurs, the momentum equations degenera…",
-    "topic": "Other",
+    "topic": "Boundary Layers & Inviscid Limits",
     "topic_tags": [
-      "well-posedness",
       "global existence"
     ],
     "tags": [],
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
-    "enrichment_hash": "5461d89e2130fe6d293f200928b9b004f9e26da3b06cc6f8d11751aff88fbcbc"
+    "enrichment_hash": "4440854387b03836ea356f4263ec94012ac52ae4e0ce675d0c1c705eb2f3e1ca"
   },
   {
     "id": "arxiv:2612.26241",
@@ -7784,7 +7981,7 @@
     "link": "https://doi.org/10.1137/25m177521x",
     "doi": "10.1137/25m177521x",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6165-6205, December 2026.   Abstract. We consider the Boltzmann equation with random uncertainties arising from the initial data and collision kernel in the whole space, along with its stochastic Galerkin (SG) approximations. By employing Green’s function method, we show that the higher-order derivatives of the solution with respect to the random variable exhibit polynomial decay over time. These results are then applied to analyze the SG method for the SG system and to demonstrate the polynomial decay of the numerical error over time.",
+    "abstract_en": "Abstract.\n                  We consider the Boltzmann equation with random uncertainties arising from the initial data and collision kernel in the whole space, along with its stochastic Galerkin (SG) approximations. By employing Green’s function method, we show that the higher-order derivatives of the solution with respect to the random variable exhibit polynomial decay over time. These results are then applied to analyze the SG method for the SG system and to demonstrate the polynomial decay of the numerical error over time.",
     "summary_zh": "Abstract. We consider the Boltzmann equation with random uncertainties arising from the initial data and collision kernel in the whole space, along with its stochastic Galerkin (SG) approximations. By employing Green’s function method, we…",
     "topic": "Kinetic Theory & Hydrodynamic Limits",
     "topic_tags": [
@@ -7793,7 +7990,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "2090ec74fd15d9ee48f39d2ceda08c09bb28398dec6a195dae2cc770aab3e193"
+    "enrichment_hash": "18ca2fc1a347afa5ee08b0f390a9253ca68ec5f7fc2d29875d70191826ae0a46"
   },
   {
     "id": "doi:10.1007/s00205-026-02265-6",
@@ -10912,14 +11109,14 @@
     "link": "https://doi.org/10.1137/25m1812737",
     "doi": "10.1137/25m1812737",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5731-5751, October 2026.   Abstract. We study deformations of a genus one Riemann surface and of a second order Abelian differential on the surface which preserve the periods of the differential with respect to a chosen canonical homology basis of the surface. We call these deformations isoperiodic. We derive a second order ordinary differential equation with rational coefficients governing the variations of the position of the unique pole of the differential under the isoperiodic deformations. The obtained equation depends on the order of the pole of the differential. We characterize the solutions of the obtained ordinary differential equations that correspond to the isoperiodic deformations. We apply these results to the theory of genus one solutions to the Boussinesq equation.",
+    "abstract_en": "Abstract.\n                  We study deformations of a genus one Riemann surface and of a second order Abelian differential on the surface which preserve the periods of the differential with respect to a chosen canonical homology basis of the surface. We call these deformations isoperiodic. We derive a second order ordinary differential equation with rational coefficients governing the variations of the position of the unique pole of the differential under the isoperiodic deformations. The obtained equation depends on the order of the pole of the differential. We characterize the solutions of the obtained ordinary differential equations that correspond to the isoperiodic deformations. We apply these results to the theory of genus one solutions to the Boussinesq equation.",
     "summary_zh": "Abstract. We study deformations of a genus one Riemann surface and of a second order Abelian differential on the surface which preserve the periods of the differential with respect to a chosen canonical homology basis of the surface. We ca…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "ba7773051ca688eecec61714bdd5a243f16487f80671644ae899f37ebef4bdf0"
+    "enrichment_hash": "bbeac2c40c34ffb456d26f5b82bb1e844f523e98f511efadd13cbab736323de1"
   },
   {
     "id": "doi:10.1007/s00021-026-01066-x",
@@ -11113,7 +11310,7 @@
   },
   {
     "id": "doi:10.1137/25m1812063",
-    "title": "Quantitative Stability of the Rossby–Haurwitz Waves of Degree 2 for the Euler Equation on [math]",
+    "title": "Quantitative Stability of the Rossby–Haurwitz Waves of Degree 2 for the Euler Equation on \\({\\mathbb{S}^2}\\)",
     "authors": "Matias G. Delgadino, Luca Melzi",
     "date": "2026-10-21",
     "discovered_at": "2026-10-21",
@@ -11125,7 +11322,7 @@
     "link": "https://doi.org/10.1137/25m1812063",
     "doi": "10.1137/25m1812063",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5709-5730, October 2026.   Abstract. We show that the degree-2 Rossby–Haurwitz traveling waves on the Euler equation on [math] are orbitally stable. Our proof is short, quantitative, and conceptually easy to follow.",
+    "abstract_en": "Abstract.\n                  We show that the degree-2 Rossby–Haurwitz traveling waves on the Euler equation on [Formula: see text] are orbitally stable. Our proof is short, quantitative, and conceptually easy to follow.",
     "summary_zh": "Abstract. We show that the degree-2 Rossby–Haurwitz traveling waves on the Euler equation on [Formula: see text] are orbitally stable. Our proof is short, quantitative, and conceptually easy to follow.",
     "topic": "Euler, Vorticity & Inviscid Flow",
     "topic_tags": [
@@ -11134,7 +11331,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "fe6616a9b3af6ceadb7f802395f37df05f457bb7368b09f92c50ed18673aa986"
+    "enrichment_hash": "8d7397856e2bc09e1a2c805d94d98d35c32e168d01aeb02f7d825ff381568488"
   },
   {
     "id": "doi:10.1088/1361-6544/aeb19d",
@@ -12146,14 +12343,14 @@
     "link": "https://doi.org/10.1137/25m1793870",
     "doi": "10.1137/25m1793870",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5623-5651, October 2026.   Abstract. We establish local-in-time existence for the Euler equations on a bounded domain with space-time dependent variable coefficients, given initial data [math] under the optimal regularity condition [math]. In the case [math], we further prove a Beale–Kato–Majda-type criterion that relates blowup in the [math] norm to the [math] norm of the variable vorticity.",
+    "abstract_en": "Abstract.\n                  We establish local-in-time existence for the Euler equations on a bounded domain with space-time dependent variable coefficients, given initial data [Formula: see text] under the optimal regularity condition [Formula: see text]. In the case [Formula: see text], we further prove a Beale–Kato–Majda-type criterion that relates blowup in the [Formula: see text] norm to the [Formula: see text] norm of the variable vorticity.",
     "summary_zh": "Abstract. We establish local-in-time existence for the Euler equations on a bounded domain with space-time dependent variable coefficients, given initial data [Formula: see text] under the optimal regularity condition [Formula: see text].…",
     "topic": "Euler, Vorticity & Inviscid Flow",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "99d15684d0b96ef41f774297db612d77e299672ee448872fa71d9ed4920b4588"
+    "enrichment_hash": "214580462ca14227c4aff3200965881f5da7148f5a1be1040a5ecf51758a5b1b"
   },
   {
     "id": "doi:10.1137/25m1777025",
@@ -12169,7 +12366,7 @@
     "link": "https://doi.org/10.1137/25m1777025",
     "doi": "10.1137/25m1777025",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5598-5622, October 2026.   Abstract. In this paper, under violation of the Syrovatskij stability condition, we prove the ill-posedness of the well-known Kelvin–Helmholtz problem of incompressible ideal magnetohydrodynamics (MHD) equations. This result underscores the stabilizing role of magnetic fields satisfying the Syrovatskij condition .",
+    "abstract_en": "Abstract.\n                  In this paper, under violation of the Syrovatskij stability condition, we prove the ill-posedness of the well-known Kelvin–Helmholtz problem of incompressible ideal magnetohydrodynamics (MHD) equations. This result underscores the stabilizing role of magnetic fields satisfying the Syrovatskij condition .",
     "summary_zh": "Abstract. In this paper, under violation of the Syrovatskij stability condition, we prove the ill-posedness of the well-known Kelvin–Helmholtz problem of incompressible ideal magnetohydrodynamics (MHD) equations. This result underscores th…",
     "topic": "MHD & Plasma",
     "topic_tags": [
@@ -12178,7 +12375,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "169165abc21bf44aebd5dd456f156f423921fb8fdb1b11a32f1e3790c4ad707b"
+    "enrichment_hash": "552cbee05daec751466411a9ba359af93b0bb865fa2cac07493215061ee80b3e"
   },
   {
     "id": "arxiv:2610.22090",
@@ -12926,7 +13123,7 @@
     "link": "https://doi.org/10.1137/25m1798034",
     "doi": "10.1137/25m1798034",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5548-5582, October 2026.   Abstract. In this paper, we investigate the time of existence of the solutions to two full dispersion models derived from the water waves equations in the shallow water regime: the Whitham equation and a Whitham–Boussinesq system in dimensions one and two. The regime is characterized by the nonlinearity parameter [math] and the shallow water parameter [math]. We extend the lifespan of the solution beyond the hyperbolic time [math]. More precisely, we establish well-posedness on the timescale of order [math] in the one-dimensional case and of order [math] in dimension two. We emphasize that for the two-dimensional case, we obtain a time of existence of order [math] in the long wave regime [math]. This kind of result seems to be new, even for the Boussinesq systems. The proofs combine energy methods with Strichartz estimates. Here, a key ingredient is to obtain new refined Strichartz estimates that",
+    "abstract_en": "Abstract.\n                  In this paper, we investigate the time of existence of the solutions to two full dispersion models derived from the water waves equations in the shallow water regime: the Whitham equation and a Whitham–Boussinesq system in dimensions one and two. The regime is characterized by the nonlinearity parameter [Formula: see text] and the shallow water parameter [Formula: see text]. We extend the lifespan of the solution beyond the hyperbolic time [Formula: see text]. More precisely, we establish well-posedness on the timescale of order [Formula: see text] in the one-dimensional case and of order [Formula: see text] in dimension two. We emphasize that for the two-dimensional case, we obtain a time of existence of order [Formula: see text] in the long wave regime [Formula: see text]. This kind of result seems to be new, even for the Boussinesq systems. The proofs combine energy methods with Strichartz estimates. Here, a key ingredient is to obtain new refined Strichartz estimates that include the small parameter [Formula: see text]. These techniques are robust and could be adapted to improve the lifespan of solutions for other equations and systems of the same form.",
     "summary_zh": "Abstract. In this paper, we investigate the time of existence of the solutions to two full dispersion models derived from the water waves equations in the shallow water regime: the Whitham equation and a Whitham–Boussinesq system in dimens…",
     "topic": "Free Boundary, Water Waves & Multiphase",
     "topic_tags": [
@@ -12935,7 +13132,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "f28aae84c4810436eccd780c09c426ded7ed8c288099465505db3d27d80c5c32"
+    "enrichment_hash": "3ee859519c949ab7b11d86466c6c8d70992cc11d22395b41f3d8290e9596f58d"
   },
   {
     "id": "arxiv:2610.13921",
@@ -12985,19 +13182,19 @@
   },
   {
     "id": "arxiv:2610.13618",
-    "title": "Global existence of strong and weak solutions to the 2D compressible Navier-Stokes-Poisson system in bounded domains with large data and vacuum",
-    "authors": "Yingzhi Du, Huijiang Zhao",
+    "title": "Global Existence of Strong and Weak Solutions to the 2D Compressible Navier-Stokes-Poisson System in Bounded Domains with Large Data and Vacuum",
+    "authors": "Yingzhi Du, Huijiang ZHAO",
     "date": "2026-10-12",
     "discovered_at": "2026-10-12",
     "submitted_at": "2026-10-09",
     "published_online_at": "",
-    "issue_date": "2027-03",
+    "issue_date": "2026",
     "source": "J. Differ. Equ.",
     "source_group": "math-fluid-pde",
     "link": "https://arxiv.org/abs/2610.13618",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.13618",
-    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum when the shear viscosity is a positive constant and the bulk one proportional to a power of the density with the power bigger than 4/3.   The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative $L^p$ estimates for the density by means of a Neumann duality argument together with a harmonic correction generated by the Navier-slip boundary condition. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates, combined with elliptic estimates for the Poisson equation, yield a uniform-in-time upper bound for the density and allow us to close the higher-order a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
+    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum. The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative Lp estimates for the density. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates with elliptic estimates for the Poisson equation yield a uniform-in-time upper bound for the density and allow us to close the a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
     "summary_zh": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence o…",
     "topic": "Other",
     "topic_tags": [
@@ -13006,7 +13203,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "journal-differential-equations",
-    "enrichment_hash": "2b34ac535a985346fa7a5365915c32b2d89560e0d37a8e50031e91b14bc4d1e1"
+    "enrichment_hash": "3b4f0dd88908e357e80123ed5b31191a2fcc05c6df9c0d3da192ff171b6b1d95"
   },
   {
     "id": "arxiv:2610.13613",
@@ -15337,7 +15534,7 @@
   },
   {
     "id": "arxiv:2609.33960",
-    "title": "Stability of 3D Stratified Plane Couette Flow: A New Lift-up Mechanism and Potential Vorticity",
+    "title": "Stability of 3D Stratified Plane Couette Flow: Wave-Shear Coupled Lift-Up and Potential Vorticity",
     "authors": "Yiting Yao",
     "date": "2026-09-29",
     "discovered_at": "2026-09-29",
@@ -15349,7 +15546,7 @@
     "link": "https://arxiv.org/abs/2609.33960",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2609.33960",
-    "abstract_en": "Since the pioneering work of Taylor and Goldstein in 1931 laid the foundation for the study of parallel stratified shear flows, non-parallel configurations have received comparatively little attention. We study the stability of the 3D Boussinesq system near the plane Couette flow $V^*=(y,0,0)$ under the vertically stratified background $η^*=αz$. The shear and stratification directions are perpendicular. This geometry produces two structural effects that are absent in the parallel configuration: an additional nonlocal coupling in the non-zero-mode system, which obstructs a directly useful symmetrization, and a wave-shear coupled lift-up mechanism for the zero modes. The transient growth due to the lift-up effect can be suppressed either by sufficiently strong stratification or under suitable assumptions on the initial data. To study the nonzero-mode system, we introduce a reformulation based on the linearized potential vorticity (PV), a fundamental quantity in geophysical fluid dynamics, to recover a better energy structure. We establish the inviscid damping of $u_{1,\\neq}$ and $u_{2,\\neq}$. We further apply the linearized PV formulation to study the linear stability of the tilted Couette flow. Finally, we use this formulation to prove the nonlinear stability for perturbations on $\\mathbb{T}\\times\\mathbb{R}\\times\\mathbb{T}$ and show that strong stratification can enhance the stability.",
+    "abstract_en": "Since the pioneering work of Taylor and Goldstein in 1931 laid the foundation for the study of parallel stratified shear flows, non-parallel configurations have received comparatively little attention. We study the stability of the 3D Boussinesq system near the plane Couette flow $V^*=(y,0,0)$ under the vertically stratified background $η^*=αz$. The shear and stratification directions are perpendicular. This geometry produces two structural effects that are absent in the parallel configuration: an additional nonlocal coupling in the non-zero-mode system, which obstructs a directly useful symmetrization, and a wave-shear coupled lift-up mechanism for the zero modes. The transient growth due to the lift-up effect can be suppressed either by sufficiently strong stratification or under suitable assumptions on the initial data. This type of lift-up can also arise in other systems with magnetic or acoustic effects, such as MHD and compressible fluid systems. To study the nonzero-mode system, we introduce a reformulation based on the linearized potential vorticity (PV), a fundamental quantity in geophysical fluid dynamics, to recover a better energy structure. We establish the inviscid damping of $u_{1,\\neq}$ and $u_{2,\\neq}$. We further apply the linearized PV formulation to study the linear stability of the tilted Couette flow and show that plane shear flows in the stratified Boussinesq system inherit spectral instability from the corresponding 2D Euler flow. Finally, we use the PV formulation to prove the nonlinear stability for perturbations on $\\mathbb{T}\\times\\mathbb{R}\\times\\mathbb{T}$ and show that strong stratification can enhance the stability.",
     "summary_zh": "Since the pioneering work of Taylor and Goldstein in 1931 laid the foundation for the study of stratified shear flows, non-parallel configurations have received comparatively little attention. In this article, we study the stability of the…",
     "topic": "Hydrodynamic Stability",
     "topic_tags": [
@@ -15359,7 +15556,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
-    "enrichment_hash": "f9dff8fc875368906359b43762e5af8916ea659267623f66cf835b153271019a"
+    "enrichment_hash": "7b730180417cd120da5a9a26062688c9e7db05b452a5397e781350fe79504734"
   },
   {
     "id": "arxiv:2609.33578",
@@ -16241,14 +16438,14 @@
     "link": "https://doi.org/10.1137/25m1786106",
     "doi": "10.1137/25m1786106",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5331-5360, October 2026.   Abstract. We study the direct enstrophy cascade at small spatial scales in statistically stationary forced-dissipated two-dimensional Navier–Stokes equations subject to the Coriolis force in the [math]-plane approximation. We provide sufficient conditions inspired by Bedrossian et al. [Arch. Ration. Mech. Anal., 237 (2020), pp. 103–145] and Xie and Bühler [J. Fluid Mech., 851 (2018), pp. 672–686] to prove that at small scales, in the presence of the Coriolis force, the so-called third-order structure function’s asymptotics follows the third-order universal law of two-dimensional turbulence without the Coriolis force. Our result indicates that at small scales, the enstrophy flux from larger to smaller scales is not affected by the Coriolis force, confirming experimental and numerical observations. To the best of our knowledge, this is the first mathematically rigorous study of the above equations.",
+    "abstract_en": "Abstract.\n                  We study the direct enstrophy cascade at small spatial scales in statistically stationary forced-dissipated two-dimensional Navier–Stokes equations subject to the Coriolis force in the [Formula: see text]-plane approximation. We provide sufficient conditions inspired by Bedrossian et al. [ Arch. Ration. Mech. Anal., 237 (2020), pp. 103–145] and Xie and Bühler [ J. Fluid Mech., 851 (2018), pp. 672–686] to prove that at small scales, in the presence of the Coriolis force, the so-called third-order structure function’s asymptotics follows the third-order universal law of two-dimensional turbulence without the Coriolis force. Our result indicates that at small scales, the enstrophy flux from larger to smaller scales is not affected by the Coriolis force, confirming experimental and numerical observations. To the best of our knowledge, this is the first mathematically rigorous study of the above equations.",
     "summary_zh": "Abstract. We study the direct enstrophy cascade at small spatial scales in statistically stationary forced-dissipated two-dimensional Navier–Stokes equations subject to the Coriolis force in the [Formula: see text]-plane approximation. We…",
     "topic": "Hydrodynamic Stability",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "f2b41ec2bb965374e187c113b4b916f541125959133af76d351cd0db0da246b2"
+    "enrichment_hash": "7f7cd48c88514f72fea05ef1503f0ffe939eb61d662094e9b954cc47a132c4fc"
   },
   {
     "id": "doi:10.1007/s00021-026-01061-2",
@@ -16287,14 +16484,14 @@
     "link": "https://doi.org/10.1137/25m1810258",
     "doi": "10.1137/25m1810258",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5258-5273, October 2026.   Abstract. We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations with a free upper boundary that evolves according to the motion of the structure, coupled via the velocity- and stress-matching conditions. Under the natural energy bounds and additional regularity assumptions on the weak solutions, we prove a non-contact property with a uniform separation of the plate from the rigid boundary. The result does not require damping in the plate equation.",
+    "abstract_en": "Abstract.\n                  We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations with a free upper boundary that evolves according to the motion of the structure, coupled via the velocity- and stress-matching conditions. Under the natural energy bounds and additional regularity assumptions on the weak solutions, we prove a non-contact property with a uniform separation of the plate from the rigid boundary. The result does not require damping in the plate equation.",
     "summary_zh": "Abstract. We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations wi…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "d58b9550b7a1e96256f9e558c08adecace609b04094dc6f8f016fdae698540d2"
+    "enrichment_hash": "d207ec474f41d35c67b678e69e26d132f3bf80f58ea5a0c092d8d235b13e5c72"
   },
   {
     "id": "doi:10.1112/jlms.70712",
