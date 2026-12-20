@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "883a3d256e1ba702",
-  "generated_at": "2026-12-20T05:22:40Z",
+  "generation_id": "f3e7960bbf912487",
+  "generated_at": "2026-12-20T06:33:41Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,42 +11,22 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 10,
-    "failed_ids": [
-      "acta-mathematica",
-      "analysis-pde",
-      "annales-henri-poincare-c",
-      "annales-scientifiques-ens",
-      "annals-math",
-      "archive-rational-mechanics-analysis",
-      "calculus-variations-pde",
-      "communications-mathematical-physics",
-      "dcds",
-      "duke-mathematical-journal",
-      "forum-mathematics-pi",
-      "inventiones-mathematicae",
-      "jams",
-      "journal-european-mathematical-society",
-      "journal-math-fluid-mechanics",
-      "journal-reine-angewandte-mathematik",
-      "nonlinearity",
-      "publications-math-ihes",
-      "selecta-mathematica"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
     "count": 921,
-    "sha256": "b1f4d16c69b8a90e6446d8ce67902edb9f9598f5961097b7ba675c5a7937a52d",
-    "bytes": 1905227
+    "sha256": "f07eecef640e70b63ea72ca772f900bf27faa19140bdd221000aea413883dba7",
+    "bytes": 1905973
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
       "count": 248,
-      "sha256": "9c236b3abf05b1707bfa8f1988ac959faa3053dc35849246aadaa4273f421e9d",
-      "bytes": 483910
+      "sha256": "1c8fda4f9baa0b210caca48bb34f9acc706c2d7dc8fda1b924f7aa5fb652671c",
+      "bytes": 484104
     }
   ]
 }
