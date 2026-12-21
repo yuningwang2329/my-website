@@ -1,5 +1,53 @@
 [
   {
+    "id": "arxiv:2612.29999",
+    "title": "Diffusion wave phenomena and L^p estimates for the compressible Hall-MHD equations in R^3",
+    "authors": "Shenghan Li, Yong Wang",
+    "date": "2026-12-21",
+    "discovered_at": "2026-12-21",
+    "submitted_at": "2026-12-18",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.29999",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.29999",
+    "abstract_en": "We investigate diffusion wave phenomena and the large-time behavior of solutions for the compressible Hall magnetohydrodynamic (Hall-MHD) equations in $\\mathbb{R}^3$. For initial perturbations that are sufficiently small in $H^3$ and belong to $L^1$, we establish delicate $L^p$ estimates that describe the combined effects of wave propagation and viscous diffusion. For $2\\leq p\\leq\\infty$, the density perturbation and the curl-free component of the velocity satisfy diffusion-wave estimates of order $(1+t)^{-\\frac32\\left(1-\\frac1p\\right) -\\frac12\\left(1-\\frac2p\\right)}$, while the divergence-free component of the velocity and the magnetic field satisfy heat-kernel-type estimates of order $(1+t)^{-\\frac32\\left(1-\\frac1p\\right)}$. In particular, for $2<p\\leq\\infty$, our density estimate improves upon the heat-kernel-type $L^p$ estimates implied by the Sobolev decay estimates of Gao and Yao~[\\textit{Discrete Contin. Dyn. Syst.}, 36 (2016), pp.~3077--3106], gaining the additional decay factor $(1+t)^{-\\frac12\\left(1-\\frac2p\\right)}$. For $1<p<2$, the density perturbation, the velocity, and its curl-free component satisfy diffusion-wave estimates of order $(1+t)^{-\\frac32\\left(1-\\frac1p\\right) -\\frac12\\left(1-\\frac2p\\right)}$, while the divergence-free component satisfies a heat-kernel-type estimate of order $(1+t)^{-\\frac32\\left(1-\\frac1p\\right)}$. The magnetic field satisfies heat-kernel-type estimates throughout $1\\leq p\\leq\\infty$. These estimates quantify the spreading effect of wave propagation and reveal the hyperbolic aspect of the system beyond the standard $L^2$ decay rates. The results also apply to the well-known compressible MHD equations, providing a unified $L^p$ description of diffusion wave phenomena for both systems.",
+    "summary_zh": "We investigate diffusion wave phenomena and the large-time behavior of solutions for the compressible Hall magnetohydrodynamic (Hall-MHD) equations in $\\mathbb{R}^3$. For initial perturbations that are sufficiently small in $H^3$ and belon…",
+    "topic": "MHD & Plasma",
+    "topic_tags": [
+      "decay"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "4e8f1e4b3b7fedb2a738fa31d990630115d0905e8fc19ebf223e6c12199fed1c"
+  },
+  {
+    "id": "arxiv:2612.29918",
+    "title": "A family of transcritical exact solutions for the 2D nonlinear shallow water equations: draining vortex inspired by a black hole",
+    "authors": "Behzad Nazari",
+    "date": "2026-12-21",
+    "discovered_at": "2026-12-21",
+    "submitted_at": "2026-12-18",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.29918",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.29918",
+    "abstract_en": "The 2D shallow water equations are the most widely used governing equations for flood modelling. Exact solutions are essential for verifying their solvers, as such solutions are free of scale effects and uncertainties inherent in measured data. To our knowledge, no exact solution has smooth 2D transcritical flow on a flat bed, where the emergence of flow regimes can be decoupled from topographic forcing. We adopt the draining vortex, a rotating black-hole analogue whose convergence causes a transcritical transition on a flat bed. Under the constant-discharge assumption of standard vortex models, no smooth steady transcritical solution exists. To remedy this, we include a distributed sink in both the continuity and momentum equations, assuming the sink removes the flow with its local velocity. The equations then reduce to conservation of total head and circulation, giving exact solutions with a smooth transcritical transition and a dry core reached at finite speed. As the solutions are exact, any difference from numerical results is purely the scheme's error. We also present exact solutions for incremental variants that test conditions reported as challenging for flood models to treat: a reversed sink for a white hole analogue, with a rotating hydraulic jump under certain far-field boundary conditions; a bed step for abrupt topography; uniform translation for an unsteady moving wet/dry front; and friction, including a spatially varied Manning roughness, for which the circulation is prescribed instead of the sink. A further unsteady 2D benchmark is obtained for wave propagation over the proposed transcritical vortex solution.",
+    "summary_zh": "The 2D shallow water equations are the most widely used governing equations for flood modelling. Exact solutions are essential for verifying their solvers, as such solutions are free of scale effects and uncertainties inherent in measured…",
+    "topic": "Euler, Vorticity & Inviscid Flow",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "1b21d4136a5ebca01d51edf80711685039c57e99bbb4a89dd41466ffdd1d66cd"
+  },
+  {
     "id": "doi:10.1002/cpa.70055",
     "title": "A Geometric Characterization of Steady Laminar Flow",
     "authors": "Theodore D. Drivas, Marc Nualart",
@@ -4828,7 +4876,7 @@
     "link": "https://doi.org/10.1137/25m1758155",
     "doi": "10.1137/25m1758155",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6424-6459, December 2026.   Abstract. For the hyperdissipative Navier–Stokes equations (up to Lions index) driven by a linear multiplicative noise and a specific random force term, we prove nonuniqueness of global in time probabilistically strong Leray–Hopf solutions by a straightforward construction without stopping time technique. As a second result, we derive local nonuniqueness of the system driven by a linear multiplicative noise and a specific DETERMINISTIC force term. Such nonuniqueness is robust in the sense that we are allowed to perturb the deterministic force term in an appropriate way. This is closely related to a critical condition on the force term under which the system is locally well-posed.",
+    "abstract_en": "Abstract.\n                  For the hyperdissipative Navier–Stokes equations (up to Lions index) driven by a linear multiplicative noise and a specific random force term, we prove nonuniqueness of global in time probabilistically strong Leray–Hopf solutions by a straightforward construction without stopping time technique. As a second result, we derive local nonuniqueness of the system driven by a linear multiplicative noise and a specific DETERMINISTIC force term. Such nonuniqueness is robust in the sense that we are allowed to perturb the deterministic force term in an appropriate way. This is closely related to a critical condition on the force term under which the system is locally well-posed.",
     "summary_zh": "Abstract. For the hyperdissipative Navier–Stokes equations (up to Lions index) driven by a linear multiplicative noise and a specific random force term, we prove nonuniqueness of global in time probabilistically strong Leray–Hopf solutions…",
     "topic": "Navier–Stokes & Viscous Flow",
     "topic_tags": [
@@ -4837,7 +4885,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "f7d884bcec3facd4a9c8fe331de9ba97044f2c36b6015cd04b4aac25c96b7472"
+    "enrichment_hash": "d9bfdec97a083c4f20a82ddd63607ec6176e1107c83def7a5e699aa9d38b9571"
   },
   {
     "id": "arxiv:2611.33110",
@@ -5549,7 +5597,7 @@
     "link": "https://doi.org/10.1137/25m179703x",
     "doi": "10.1137/25m179703x",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6400-6423, December 2026.   Abstract. Motivated by the interactions between wind and water, this paper investigates the dynamics of interfacial waves in general two-phase flows, characterized as free-boundary problems governed by the Euler equations. We provide a comprehensive derivation of the linearized system for these general two-phase configurations. Then, we study the instability of wave perturbations around steady circular flows, deriving a semicircle law that restricts the locations of unstable modes. Finally, we establish necessary and sufficient conditions for the instability of such interfacial waves specifically in perturbed Taylor–Couette flows.",
+    "abstract_en": "Abstract.\n                  Motivated by the interactions between wind and water, this paper investigates the dynamics of interfacial waves in general two-phase flows, characterized as free-boundary problems governed by the Euler equations. We provide a comprehensive derivation of the linearized system for these general two-phase configurations. Then, we study the instability of wave perturbations around steady circular flows, deriving a semicircle law that restricts the locations of unstable modes. Finally, we establish necessary and sufficient conditions for the instability of such interfacial waves specifically in perturbed Taylor–Couette flows.",
     "summary_zh": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6400-6423, December 2026. Abstract. Motivated by the interactions between wind and water, this paper investigates the dynamics of interfacial waves in general two-phase flows,…",
     "topic": "Hydrodynamic Stability",
     "topic_tags": [
@@ -5559,7 +5607,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "80587f9325efb4ce5fb0339b081768bd3db35d951b918663b2d30aa2885bfe44"
+    "enrichment_hash": "2cb4e2568e581f845759a9dcc15c622abf8107aa7bbcffbb6dfd7f68d70c772b"
   },
   {
     "id": "doi:10.1137/25m1730120",
@@ -5575,14 +5623,14 @@
     "link": "https://doi.org/10.1137/25m1730120",
     "doi": "10.1137/25m1730120",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6365-6399, December 2026.   Abstract. In this paper we prove the existence of global weak dissipative martingale solutions for a one-dimensional compressible fluid model with capillarity and density dependent viscosity, driven by random initial data and a stochastic forcing term. These solutions are weak in both PDEs and Probability sense and may have vacuum regions. The proof relies on the construction of an approximating system which provides extra dissipation properties and the convergence is based on an appropriate truncation of the velocity field in the momentum equation and a stochastic compactness argument.",
+    "abstract_en": "Abstract.\n                  In this paper we prove the existence of global weak dissipative martingale solutions for a one-dimensional compressible fluid model with capillarity and density dependent viscosity, driven by random initial data and a stochastic forcing term. These solutions are weak in both PDEs and Probability sense and may have vacuum regions. The proof relies on the construction of an approximating system which provides extra dissipation properties and the convergence is based on an appropriate truncation of the velocity field in the momentum equation and a stochastic compactness argument.",
     "summary_zh": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6365-6399, December 2026. Abstract. In this paper we prove the existence of global weak dissipative martingale solutions for a one-dimensional compressible fluid model with ca…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "52c7ac84d2e3c78ad8e53e8234590fdb2a1e5dbb5097dd36470b916365a03688"
+    "enrichment_hash": "706e23746420e30818da5d35e2a7a9125aaaf32c199b8ee9049e60004ef6de15"
   },
   {
     "id": "doi:10.1007/s00021-026-01073-y",
@@ -16507,14 +16555,14 @@
     "link": "https://doi.org/10.1137/25m1810258",
     "doi": "10.1137/25m1810258",
     "arxiv_url": "",
-    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 5, Page 5258-5273, October 2026.   Abstract. We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations with a free upper boundary that evolves according to the motion of the structure, coupled via the velocity- and stress-matching conditions. Under the natural energy bounds and additional regularity assumptions on the weak solutions, we prove a non-contact property with a uniform separation of the plate from the rigid boundary. The result does not require damping in the plate equation.",
+    "abstract_en": "Abstract.\n                  We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations with a free upper boundary that evolves according to the motion of the structure, coupled via the velocity- and stress-matching conditions. Under the natural energy bounds and additional regularity assumptions on the weak solutions, we prove a non-contact property with a uniform separation of the plate from the rigid boundary. The result does not require damping in the plate equation.",
     "summary_zh": "Abstract. We address the fluid-structure interaction between a viscous incompressible fluid and an elastic plate forming its moving upper boundary in three dimensions. The fluid is described by the incompressible Navier–Stokes equations wi…",
     "topic": "Other",
     "topic_tags": [],
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "d58b9550b7a1e96256f9e558c08adecace609b04094dc6f8f016fdae698540d2"
+    "enrichment_hash": "d207ec474f41d35c67b678e69e26d132f3bf80f58ea5a0c092d8d235b13e5c72"
   },
   {
     "id": "doi:10.1112/jlms.70712",
