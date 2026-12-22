@@ -1,5 +1,103 @@
 [
   {
+    "id": "arxiv:2612.32830",
+    "title": "Finite-Time Blow-Up with Bounded Vorticity for the Three-Dimensional Incompressible Euler Equations",
+    "authors": "Cheng Yang",
+    "date": "2026-12-22",
+    "discovered_at": "2026-12-22",
+    "submitted_at": "2026-12-20",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.32830",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.32830",
+    "abstract_en": "We construct a finite-energy $C^1$ solution of the incompressible Euler equations on $\\mathbb R^3$ whose velocity gradient blows up at a finite time $T_*$ while its vorticity remains uniformly bounded. The flow is axisymmetric without swirl. The initial velocity belongs to $B^{5/4}_{12,1}$, and the initial vorticity is continuous, compactly supported and smooth away from the origin. We group disjoint vortex rings by their initial aspect ratio. Within each group, the rings amplify the strain at the origin as their radial and axial scales become comparable. Although the vorticity vanishes there throughout the evolution, the radial strain and $\\|\\nabla U(t)\\|_{L^\\infty}$ both grow like $(T_*-t)^{-1}$. As $t\\uparrow T_*$, the vorticity converges uniformly to a continuous limit and the velocity converges uniformly to a field that fails to be Lipschitz at the origin.   For each prescribed $3<p<\\infty$, we vary the ring amplitudes and group sizes to obtain finite-time breakdown in $B^{1+3/p}_{p,1}$ with bounded vorticity. This rules out extending the classical Beale--Kato--Majda $L^1_tL^\\infty_x$ vorticity criterion to these critical velocity spaces. We also prove that the frequency summation exponent $q=1$ in the critical Besov continuation criterion is sharp. For a single modified example, the vorticity extends continuously to $T_*$ in $\\dot B^0_{\\infty,q}$ for every $1<q\\le\\infty$, while $\\int_0^{T_*}\\|Ω(t)\\|_{\\dot B^0_{\\infty,1}}\\,dt=\\infty$.",
+    "summary_zh": "We construct a finite-energy $C^1$ solution of the incompressible Euler equations on $\\mathbb R^3$ whose velocity gradient blows up at a finite time $T_*$ while its vorticity remains uniformly bounded. The flow is axisymmetric without swir…",
+    "topic": "Other",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "d5412eb60fb0d593a31e395c13a0143ab04433903981a86fe40a05ab1537e7f8"
+  },
+  {
+    "id": "arxiv:2612.32362",
+    "title": "Weak sequential stability for a transient compressible fluid model for heat-conducting and chemically reacting mixtures",
+    "authors": "Miroslav Bulíček, Ansgar Jüngel, Milan Pokorný, Nicola Zamponi",
+    "date": "2026-12-22",
+    "discovered_at": "2026-12-22",
+    "submitted_at": "2026-12-19",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.32362",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.32362",
+    "abstract_en": "The weak sequential stability of finite energy weak solutions to a transient compressible Navier--Stokes--Fourier system for chemically reacting fluid mixtures with distinct molar masses is proved. The partial mass densities satisfy reaction-cross-diffusion equations with Fick--Onsager fluxes, given by a symmetric, generally non-diagonal mobility matrix, and include thermodiffusion effects. All constitutive relations are derived in a thermodynamically consistent way from a Helmholtz free energy, whose mixing term is modified for technical reasons. A key idea is the representation of the pressure as a function of the projected chemical potentials, the total mass density, and the temperature, increasing in the total mass density, which extends the isothermal setting of [Dreyer, Druet, Gajewski, Guhlke '20] to the non-isothermal case. Combined with the div-curl lemma and the effective viscous flux identity, this yields the strong convergence of the total mass density. As the proof requires an $L^2$ bound, the condition $γ\\ge 9/5$ needs to be imposed on the adiabatic exponent $γ$. The strict convexity of the free energy and bounds on the projected chemical potentials then give the strong convergence of the partial densities and exclude partial vacuum. The novelties are the non-isothermal setting, a different free energy than in Dreyer et al., and a different treatment of the partial densities.",
+    "summary_zh": "The weak sequential stability of finite energy weak solutions to a transient compressible Navier--Stokes--Fourier system for chemically reacting fluid mixtures with distinct molar masses is proved. The partial mass densities satisfy reacti…",
+    "topic": "Hydrodynamic Stability",
+    "topic_tags": [
+      "stability"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "7c809a04a69556d62517c08afcab6f7694fbea612c79de922591482b908f6c1e"
+  },
+  {
+    "id": "arxiv:2612.31997",
+    "title": "Nonexistence of critical axisymmetric self-similar Euler profiles",
+    "authors": "Thomas Yizhao Hou, Changhe Yang",
+    "date": "2026-12-22",
+    "discovered_at": "2026-12-22",
+    "submitted_at": "2026-12-19",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.31997",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.31997",
+    "abstract_en": "We prove that a smooth axis-regular backward self-similar profile of the three-dimensional axisymmetric Euler equations at the spatial exponent λ = 1/2 is trivial if its rescaled stream function and first derivatives vanish at infinity. More generally, sublinear growth of the meridional velocity leaves only uniform axial flows. Decay of the stream function and of the rescaled azimuthal vorticity divided by radius also suffices for triviality. For any spatial exponent, the decay hypotheses of the main theorem rule out stationary points of the rescaled meridional drift with nonzero swirl. The proof reduces to an outgoing half-disk. Nonzero swirl would give a cap away from the axis. We minimize a Lyapunov function for the drift over the nonisolated stationary points in the closed cap. Transverse analyticity and elliptic boundary regularity make the minimizing set a compact one-dimensional manifold with at most one boundary point. Positive divergence excludes circles, giving a contradiction.",
+    "summary_zh": "We prove that a smooth axis-regular backward self-similar profile of the three-dimensional axisymmetric Euler equations at the spatial exponent λ = 1/2 is trivial if its rescaled stream function and first derivatives vanish at infinity. Mo…",
+    "topic": "Euler, Vorticity & Inviscid Flow",
+    "topic_tags": [
+      "decay"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "7031afb7675b91744e02ef7c314316141d45613296d7e3f26e7867a5bcd3ba83"
+  },
+  {
+    "id": "arxiv:2612.31987",
+    "title": "High-probability global existence in $H^{1/2}$ for 3D Navier--Stokes with transport noise",
+    "authors": "Yuyang Ye",
+    "date": "2026-12-22",
+    "discovered_at": "2026-12-22",
+    "submitted_at": "2026-12-19",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.31987",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.31987",
+    "abstract_en": "We consider the 3D stochastic Navier--Stokes equations with transport noise and initial data in the critical space $H^{1/2}_σ(\\mathbb T^3)$. The strong solution is global with high probability when the transport noise has sufficiently large intensity and sufficiently high frequency. The key step is a critical $L^5$ estimate for the stochastic Stokes equation that is uniform in the noise frequency. We prove this estimate by interpolating between the energy bound and a subcritical estimate obtained by parabolic rescaling.",
+    "summary_zh": "We consider the 3D stochastic Navier--Stokes equations with transport noise and initial data in the critical space $H^{1/2}_σ(\\mathbb T^3)$. The strong solution is global with high probability when the transport noise has sufficiently larg…",
+    "topic": "Hydrodynamic Stability",
+    "topic_tags": [
+      "global existence"
+    ],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "78ee4d6c8c91ffad8561527dd88762bc7221876d7495f750887b26fc9dda7d56"
+  },
+  {
     "id": "arxiv:2612.31331",
     "title": "Non-Existence of Strong Solutions to the 2D Stochastic Navier-Stokes Equations with No-Slip Boundary",
     "authors": "Daniel Goodair",
@@ -10954,7 +11052,7 @@
   },
   {
     "id": "arxiv:2610.33973",
-    "title": "Swirl ill-posedness for incompressible fluids in (sub)critical spaces",
+    "title": "Norm inflation and swirl dynamics for axisymmetric incompressible fluids",
     "authors": "Tobias Barker, Ruilin Hu",
     "date": "2026-10-27",
     "discovered_at": "2026-10-27",
@@ -10966,7 +11064,7 @@
     "link": "https://arxiv.org/abs/2610.33973",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.33973",
-    "abstract_en": "For the 3D Navier-Stokes equations with sufficiently smooth initial data having zero swirl $u_{0θ}\\equiv 0$, Ladyzhenskaya \\cite{L1968} and Ukhovskii and Yudovich \\cite{UY1968} established global regularity. It has since remained open as to whether well-posedness still holds for smooth axisymmetric initial data, with the initial swirl being smaller than an \\textit{absolute} constant in a critical space. In this remark, we prove \\textit{norm inflation} occurs for the Navier-Stokes scalar swirl component, with initial smallness in the critical space $\\dot{H}^{\\frac{1}{2}}$ or even subcritical Sobolev spaces. We also obtain norm inflation for the 3D Euler swirl \\textit{vector} in the Euler subcritical space $\\dot{H}^3$. Our results are achieved by introducing an anisotropic scale in Luo's supercritical norm inflation construction \\cite{Luo24}, as well as performing an anisotropic bootstrap argument to get a sufficiently small swirl remainder term.",
+    "abstract_en": "We give the first example of a space $X$ such that norm inflation for the 3D Navier-Stokes occurs, yet $L^{\\infty}(0,T; X)$ is a regularity criterion. This is obtained by establishing norm inflation for a wide class of slightly supercritical weighted $\\dot H^{\\frac12}$ spaces, including those with iterated logarithmic weights. Moreover, this clarifies that norm inflation still occurs for spaces between those in Luo's norm inflation construction \\cite{Luo24} for $\\dot{H}^{s}$ $(0<s<\\tfrac{1}{2})$ and the critical space $\\dot{H}^{\\frac{1}{2}}$, where norm inflation cannot occur. By building upon the construction in \\cite{Luo24}, we accomplish this result by using interpolation inequalities for log-type weighted Sobolev spaces and minimizing the anisotropy loss in the continuation/bootstrap argument from \\cite{Luo24}.   For the 3D Navier-Stokes equations with sufficiently smooth initial data having zero swirl $u_{0θ}\\equiv 0$, Ladyzhenskaya \\cite{L1968} and Ukhovskii and Yudovich \\cite{UY1968} established global regularity. It has since remained open as to whether well-posedness still holds for smooth axisymmetric initial data, with the initial swirl being smaller than an \\textit{absolute} constant in a critical space. In the second part of the paper, we prove \\textit{norm inflation} occurs for the Navier-Stokes scalar swirl component, with initial smallness in the critical space $\\dot{H}^{\\frac{1}{2}}$ or even subcritical Sobolev spaces. We also obtain norm inflation for the 3D Euler swirl \\textit{vector} in the Euler subcritical space $\\dot{H}^3$. Our results are achieved by introducing an anisotropic scale in Luo's supercritical norm inflation construction \\cite{Luo24}, as well as performing an anisotropic bootstrap argument to get a sufficiently small swirl remainder term.",
     "summary_zh": "For the 3D Navier-Stokes equations with sufficiently smooth initial data having zero swirl $u_{0θ}\\equiv 0$, Ladyzhenskaya \\cite{L1968} and Ukhovskii and Yudovich \\cite{UY1968} established global regularity. It has since remained open as t…",
     "topic": "Other",
     "topic_tags": [
@@ -10975,7 +11073,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
-    "enrichment_hash": "ed24db1881b1c26fcb23289a7a7bfb7277a78bbb98ce38508cf5b57527233661"
+    "enrichment_hash": "ea259b213b487fcb439b5c65dc9ba31dbaa699ed7f7f1e76876a9979b66516db"
   },
   {
     "id": "arxiv:2610.33951",
@@ -13520,19 +13618,19 @@
   },
   {
     "id": "arxiv:2610.13618",
-    "title": "Global existence of strong and weak solutions to the 2D compressible Navier-Stokes-Poisson system in bounded domains with large data and vacuum",
-    "authors": "Yingzhi Du, Huijiang Zhao",
+    "title": "Global Existence of Strong and Weak Solutions to the 2D Compressible Navier-Stokes-Poisson System in Bounded Domains with Large Data and Vacuum",
+    "authors": "Yingzhi Du, Huijiang ZHAO",
     "date": "2026-10-12",
     "discovered_at": "2026-10-12",
     "submitted_at": "2026-10-09",
     "published_online_at": "",
-    "issue_date": "2027-03",
+    "issue_date": "2026",
     "source": "J. Differ. Equ.",
     "source_group": "math-fluid-pde",
     "link": "https://arxiv.org/abs/2610.13618",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.13618",
-    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum when the shear viscosity is a positive constant and the bulk one proportional to a power of the density with the power bigger than 4/3.   The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative $L^p$ estimates for the density by means of a Neumann duality argument together with a harmonic correction generated by the Navier-slip boundary condition. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates, combined with elliptic estimates for the Poisson equation, yield a uniform-in-time upper bound for the density and allow us to close the higher-order a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
+    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum. The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative Lp estimates for the density. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates with elliptic estimates for the Poisson equation yield a uniform-in-time upper bound for the density and allow us to close the a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
     "summary_zh": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence o…",
     "topic": "Other",
     "topic_tags": [
@@ -13541,7 +13639,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "journal-differential-equations",
-    "enrichment_hash": "2b34ac535a985346fa7a5365915c32b2d89560e0d37a8e50031e91b14bc4d1e1"
+    "enrichment_hash": "3b4f0dd88908e357e80123ed5b31191a2fcc05c6df9c0d3da192ff171b6b1d95"
   },
   {
     "id": "arxiv:2610.13613",
@@ -14527,7 +14625,7 @@
   },
   {
     "id": "arxiv:2610.05965",
-    "title": "Steady-State Phase Transition States and Large-Time Asymptotics for the Cauchy Problem of Compressible Navier-Stokes Equations with van der Waals Equation of State",
+    "title": "Stationary Phase Transition States and Long-Time Asymptotics for the Cauchy Problem of Compressible Navier--Stokes Equations with Van der Waals Equation of State",
     "authors": "Yazhou Chen, Yi Peng, Xiaoding Shi, Xiaoping Wang",
     "date": "2026-10-06",
     "discovered_at": "2026-10-06",
@@ -14539,17 +14637,16 @@
     "link": "https://arxiv.org/abs/2610.05965",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.05965",
-    "abstract_en": "We study the Cauchy problem for the one-dimensional isothermal compressible Navier--Stokes system with the van der Waals equation of state, and analyze the well-posedness and asymptotic stability of steady-state phase-transition solutions at subcritical temperatures. Working in Lagrangian coordinates, we use variational techniques to construct piecewise smooth steady-state solutions corresponding to two-phase equilibrium states under finite-mass perturbations. Introducing artificial-viscosity regularization, we first establish existence of the global minimizer of the regularized variational problem, unique within each fixed symmetry class; passing to the vanishing artificial-viscosity limit then yields a physically admissible steady-state solution with two phase interfaces. For initial perturbations that are small with respect to energy, piecewise-gradient, total-variation, and integral norms but may exhibit large pointwise jumps across phase boundaries, we derive uniform a priori bounds for weak solutions near the two-phase equilibrium profile. We further prove that these global weak solutions converge to the steady-state two-phase equilibrium in $L^\\infty(\\mathbb{R})$ as $t\\to\\infty$, thereby characterizing their large-time asymptotic behavior. Physically, finite mass perturbations break the uniqueness of the uniform steady state and generate infinitely many piecewise constant two-phase equilibria satisfying the Maxwell equal-area rule. Artificial viscosity acts as a selection principle that singles out the physically relevant two-interface steady-state configuration, and this two-phase equilibrium is asymptotically stable under small integral perturbations that allow large-amplitude discontinuities at phase interfaces.",
+    "abstract_en": "We study the Cauchy problem for the one-dimensional isothermal compressible Navier--Stokes system with the van der Waals equation of state at subcritical temperatures, in Lagrangian coordinates. A capillary (Korteweg-type) regularization of the steady variational problem under the finite-mass constraint admits a global minimizer, unique within each configuration class (single-peak or single-valley); the vanishing-capillary limit yields a physically admissible stationary two-phase solution with two interfaces, the regularization acting as a selection principle among the infinitely many Maxwell equilibria. For initial data close to the two-phase equilibrium in energy, piecewise-gradient, total-variation and integral norms, but allowing large pointwise jumps across phase boundaries, we derive uniform a priori bounds and prove global existence of weak solutions. These solutions converge to the stationary two-phase equilibrium in $L^\\infty(\\mathbb{R})$ as $t\\to\\infty$; hence the selected configuration is asymptotically stable under small perturbations admitting large-amplitude discontinuities.",
     "summary_zh": "We study the Cauchy problem for the one-dimensional isothermal compressible Navier--Stokes system with the van der Waals equation of state, and analyze the well-posedness and asymptotic stability of steady-state phase-transition solutions…",
     "topic": "Free Boundary, Water Waves & Multiphase",
     "topic_tags": [
-      "stability",
-      "well-posedness"
+      "global existence"
     ],
     "tags": [],
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
-    "enrichment_hash": "701188694f7e506d499c70d1dc67e1859c41269a0a468d388d050bd6f7a41cbe"
+    "enrichment_hash": "863eca68efd426e50f7c992ec0d10d8648f770f84746e31fd302c30261128f0d"
   },
   {
     "id": "arxiv:2610.05837",
