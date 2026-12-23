@@ -1,5 +1,28 @@
 [
   {
+    "id": "doi:10.1088/1361-6544/aece4f",
+    "title": "Onsager-type energy equality and Prodi–Serrin uniqueness for electrodiffusion systems",
+    "authors": "Ruimeng Hu, Quyuan Lin, Qirui Peng",
+    "date": "2026-12-23",
+    "discovered_at": "2026-12-23",
+    "submitted_at": "",
+    "published_online_at": "2026-12-23",
+    "issue_date": "2026-12-31",
+    "source": "Nonlinearity",
+    "source_group": "math-fluid-pde",
+    "link": "https://doi.org/10.1088/1361-6544/aece4f",
+    "doi": "10.1088/1361-6544/aece4f",
+    "arxiv_url": "",
+    "abstract_en": "Abstract\n                  \n                    We study weak solutions of electrodiffusion systems coupling the Nernst–Planck equations with fluid models. First, for the three-dimensional Nernst–Planck–Euler system, we establish an Onsager-type criterion for the validity of the coupled kinetic-electrostatic energy balance. The energy equality is shown to hold for weak solutions whose velocity satisfies critical Besov regularity and a vanishing dyadic flux condition. Furthermore, assuming the corresponding Onsager-type regularity for the ionic concentrations, we also prove parabolic regularity, preservation of non-negativity of the concentrations, and the associated charge-density energy identity. Second, for the three-dimensional Nernst–Planck–Navier–Stokes system, we prove a Prodi–Serrin-type uniqueness criterion for Leray–Hopf solutions: uniqueness in the Leray–Hopf class holds whenever the velocity field lies in the Ladyzhenskaya–Prodi–Serrin class\n                    \n                      \n                        \n                      \n                      \n                        \n                          \n                            L\n                            t\n                            p\n                          \n                          \n                            L\n                            x\n                            q\n                          \n                        \n                      \n                    \n                    with\n                    \n                      \n                        \n                      \n                      \n                        \n                          2\n                          \n                            /\n                          \n                          p\n                          +\n                          3\n                          \n                            /\n                          \n                          q\n                          =\n                          1\n                        \n                      \n                    \n                    and\n                    \n                      \n                        \n                      \n                      \n                        \n                          q\n                          &gt;\n                          3\n                        \n                      \n                    \n                    . These results extend energy-equality and weak–strong uniqueness principles from incompressible fluid dynamics to electrodiffusion models involving convection, diffusion, and self-consistent electrostatic forcing.",
+    "summary_zh": "Abstract We study weak solutions of electrodiffusion systems coupling the Nernst–Planck equations with fluid models. First, for the three-dimensional Nernst–Planck–Euler system, we establish an Onsager-type criterion for the validity of th…",
+    "topic": "Other",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "nonlinearity",
+    "enrichment_hash": "0979e596b62fb809113d542269dd9f8fbe3588c08ef522d0dcf859d4a81df25d"
+  },
+  {
     "id": "arxiv:2612.36644",
     "title": "Decay and asymptotic behavior for the two dimensional Navier-Stokes-Schrödinger map system",
     "authors": "Jiaxi Huang, Xiaotong Sun, Lifeng Zhao",
@@ -14274,19 +14297,19 @@
   },
   {
     "id": "arxiv:2610.13618",
-    "title": "Global existence of strong and weak solutions to the 2D compressible Navier-Stokes-Poisson system in bounded domains with large data and vacuum",
-    "authors": "Yingzhi Du, Huijiang Zhao",
+    "title": "Global Existence of Strong and Weak Solutions to the 2D Compressible Navier-Stokes-Poisson System in Bounded Domains with Large Data and Vacuum",
+    "authors": "Yingzhi Du, Huijiang ZHAO",
     "date": "2026-10-12",
     "discovered_at": "2026-10-12",
     "submitted_at": "2026-10-09",
     "published_online_at": "",
-    "issue_date": "2027-03",
+    "issue_date": "2026",
     "source": "J. Differ. Equ.",
     "source_group": "math-fluid-pde",
     "link": "https://arxiv.org/abs/2610.13618",
     "doi": "",
     "arxiv_url": "https://arxiv.org/abs/2610.13618",
-    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum when the shear viscosity is a positive constant and the bulk one proportional to a power of the density with the power bigger than 4/3.   The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative $L^p$ estimates for the density by means of a Neumann duality argument together with a harmonic correction generated by the Navier-slip boundary condition. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates, combined with elliptic estimates for the Poisson equation, yield a uniform-in-time upper bound for the density and allow us to close the higher-order a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
+    "abstract_en": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions. We establish the global existence of a unique strong solution and of a global weak solution for arbitrarily large initial data allowing vacuum. The main difficulties arise from the interaction between the Poisson force and the general boundary geometry. To overcome them, we introduce a modified material derivative and derive quantitative Lp estimates for the density. We further obtain a pointwise representation of the effective viscous flux by pulling back the Neumann Green function on the unit disk through a conformal mapping. The resulting commutator estimates with elliptic estimates for the Poisson equation yield a uniform-in-time upper bound for the density and allow us to close the a priori estimates. Finally, the global weak solution is constructed through a charge-preserving approximation and compactness argument.",
     "summary_zh": "We study the two-dimensional compressible Navier-Stokes-Poisson system in a general simply connected bounded domain with Navier-slip boundary conditions and a positive, possibly non-flat, doping profile. We establish the global existence o…",
     "topic": "Other",
     "topic_tags": [
@@ -14295,7 +14318,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "journal-differential-equations",
-    "enrichment_hash": "2b34ac535a985346fa7a5365915c32b2d89560e0d37a8e50031e91b14bc4d1e1"
+    "enrichment_hash": "3b4f0dd88908e357e80123ed5b31191a2fcc05c6df9c0d3da192ff171b6b1d95"
   },
   {
     "id": "arxiv:2610.13613",
