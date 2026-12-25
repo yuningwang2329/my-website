@@ -1,27 +1,30 @@
 {
   "schema_version": 1,
-  "generation_id": "7eb1cb90a0dc8eba",
-  "generated_at": "2026-12-25T01:17:22Z",
+  "generation_id": "ff64d7ad9a686aad",
+  "generated_at": "2026-12-25T03:25:02Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 752,
+    "current": 756,
     "archived": 487,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 27,
+    "succeeded": 24,
     "failed_ids": [
-      "archive-rational-mechanics-analysis",
-      "dcds"
+      "annales-henri-poincare-c",
+      "annales-scientifiques-ens",
+      "duke-mathematical-journal",
+      "journal-reine-angewandte-mathematik",
+      "selecta-mathematica"
     ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 752,
-    "sha256": "00d86024769268e1d9b2d63fc37feaf15c4dd75975db6c82ceb824a84079f245",
-    "bytes": 1546181
+    "count": 756,
+    "sha256": "88eb2c92fffca8c7eebb9012270441ff03de987cc0122efd90d7c402ceb707f3",
+    "bytes": 1555090
   },
   "archives": [
     {
