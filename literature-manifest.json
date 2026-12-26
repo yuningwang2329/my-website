@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "21be958bb1c98015",
-  "generated_at": "2026-12-26T01:07:19Z",
+  "generation_id": "e4df699a2e868a11",
+  "generated_at": "2026-12-26T03:24:42Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,8 +11,10 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 29,
-    "failed_ids": []
+    "succeeded": 28,
+    "failed_ids": [
+      "jams"
+    ]
   },
   "current": {
     "path": "fluids.json",
