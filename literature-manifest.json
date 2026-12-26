@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "e4df699a2e868a11",
-  "generated_at": "2026-12-26T03:24:42Z",
+  "generation_id": "1791c933b9edb3f0",
+  "generated_at": "2026-12-26T06:18:37Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,9 +11,17 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 28,
+    "succeeded": 20,
     "failed_ids": [
-      "jams"
+      "annales-scientifiques-ens",
+      "archive-rational-mechanics-analysis",
+      "calculus-variations-pde",
+      "dcds",
+      "inventiones-mathematicae",
+      "journal-european-mathematical-society",
+      "journal-math-fluid-mechanics",
+      "nonlinearity",
+      "publications-math-ihes"
     ]
   },
   "current": {
