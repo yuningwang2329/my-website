@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "1791c933b9edb3f0",
-  "generated_at": "2026-12-26T06:18:37Z",
+  "generation_id": "cb1cc814b3ec1b93",
+  "generated_at": "2026-12-26T07:21:45Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,11 +11,10 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 20,
+    "succeeded": 21,
     "failed_ids": [
-      "annales-scientifiques-ens",
-      "archive-rational-mechanics-analysis",
-      "calculus-variations-pde",
+      "annales-henri-poincare-c",
+      "communications-mathematical-physics",
       "dcds",
       "inventiones-mathematicae",
       "journal-european-mathematical-society",
