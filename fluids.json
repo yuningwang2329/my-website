@@ -18313,28 +18313,5 @@
     "relevance": "unknown",
     "source_id": "archive-rational-mechanics-analysis",
     "enrichment_hash": "eb5fee4cb70a3d123b828a53d21e68d2ad77ee00b61073c67e7f285f9efe66f4"
-  },
-  {
-    "id": "doi:10.1007/s00021-026-01057-y",
-    "title": "Multilayered Fluid–Structure Interactions: Existence of Weak Solutions For Time-Periodic and Initial-Value Problems",
-    "authors": "Claudiu Mîndrilă, Arnab Roy",
-    "date": "2026-09-27",
-    "discovered_at": "2026-09-27",
-    "submitted_at": "",
-    "published_online_at": "2026-09-26",
-    "issue_date": "2026-11",
-    "source": "J. Math. Fluid Mech.",
-    "source_group": "math-fluid-pde",
-    "link": "https://doi.org/10.1007/s00021-026-01057-y",
-    "doi": "10.1007/s00021-026-01057-y",
-    "arxiv_url": "",
-    "abstract_en": "",
-    "summary_zh": "无摘要内容。",
-    "topic": "Other",
-    "topic_tags": [],
-    "tags": [],
-    "relevance": "unknown",
-    "source_id": "journal-math-fluid-mechanics",
-    "enrichment_hash": "dfac10e2866e2c8cd2ede03132a57b41e9dfbea8163fbedb32e482df88273097"
   }
 ]
