@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "4d7592828b10e5b6",
-  "generated_at": "2026-12-27T06:06:39Z",
+  "generation_id": "c6e6fcef282caf01",
+  "generated_at": "2026-12-27T07:21:53Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,10 +11,13 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 27,
+    "succeeded": 24,
     "failed_ids": [
-      "analysis-pde",
-      "communications-mathematical-physics"
+      "acta-mathematica",
+      "archive-rational-mechanics-analysis",
+      "forum-mathematics-pi",
+      "jams",
+      "selecta-mathematica"
     ]
   },
   "current": {
