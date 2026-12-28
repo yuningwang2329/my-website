@@ -1,38 +1,39 @@
 {
   "schema_version": 1,
-  "generation_id": "c6e6fcef282caf01",
-  "generated_at": "2026-12-27T07:21:53Z",
+  "generation_id": "470a514de5bb2a50",
+  "generated_at": "2026-12-28T01:01:17Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 757,
-    "archived": 491,
+    "current": 756,
+    "archived": 492,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 24,
+    "succeeded": 23,
     "failed_ids": [
-      "acta-mathematica",
-      "archive-rational-mechanics-analysis",
-      "forum-mathematics-pi",
-      "jams",
-      "selecta-mathematica"
+      "annales-henri-poincare-c",
+      "arxiv-math-ap",
+      "dcds",
+      "inventiones-mathematicae",
+      "journal-math-fluid-mechanics",
+      "nonlinearity"
     ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 757,
-    "sha256": "77d243c0bf1a3c6727061d84d5cfd756917b3cb1102b09a94d4023d23689b872",
-    "bytes": 1560854
+    "count": 756,
+    "sha256": "8f8a8190f5613feb61957b6cbcde7715ce40c872cc4bf9371abbe2713ae1202c",
+    "bytes": 1559854
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 491,
-      "sha256": "3ae1da552ee8ec6f78df1116adaaea42c2d7a244b7b6c185ac42fdd448dd22ef",
-      "bytes": 997129
+      "count": 492,
+      "sha256": "1ddf72ac3be7889615070503b9669c6f9edc908e2714c787be13c3137b832597",
+      "bytes": 998129
     }
   ]
 }

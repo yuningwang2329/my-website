@@ -18287,31 +18287,5 @@
     "relevance": "unknown",
     "source_id": "arxiv-math-ap",
     "enrichment_hash": "576599fdefbb7bd54109f7902a7b581d3e3150fb9244bce0e166802603e2c856"
-  },
-  {
-    "id": "doi:10.1007/s00205-026-02246-9",
-    "title": "On the Uniqueness and Structural Stability of Couette-Poiseuille Flow in a Channel for Arbitrary Values of the Flux",
-    "authors": "Giovanni P. Galdi, Filippo Gazzola, Mikhail Korobkov, Xiao Ren, Gianmarco Sperone",
-    "date": "2026-09-28",
-    "discovered_at": "2026-09-28",
-    "submitted_at": "",
-    "published_online_at": "2026-09-27",
-    "issue_date": "2026-10",
-    "source": "Arch. Ration. Mech. Anal.",
-    "source_group": "math-fluid-pde",
-    "link": "https://doi.org/10.1007/s00205-026-02246-9",
-    "doi": "10.1007/s00205-026-02246-9",
-    "arxiv_url": "",
-    "abstract_en": "",
-    "summary_zh": "无摘要内容。",
-    "topic": "Hydrodynamic Stability",
-    "topic_tags": [
-      "stability",
-      "Couette flow"
-    ],
-    "tags": [],
-    "relevance": "unknown",
-    "source_id": "archive-rational-mechanics-analysis",
-    "enrichment_hash": "eb5fee4cb70a3d123b828a53d21e68d2ad77ee00b61073c67e7f285f9efe66f4"
   }
 ]
