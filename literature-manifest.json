@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "470a514de5bb2a50",
-  "generated_at": "2026-12-28T01:01:17Z",
+  "generation_id": "007cc1d9592455b6",
+  "generated_at": "2026-12-28T03:23:11Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,14 +11,11 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 23,
+    "succeeded": 26,
     "failed_ids": [
-      "annales-henri-poincare-c",
-      "arxiv-math-ap",
-      "dcds",
-      "inventiones-mathematicae",
-      "journal-math-fluid-mechanics",
-      "nonlinearity"
+      "calculus-variations-pde",
+      "jams",
+      "publications-math-ihes"
     ]
   },
   "current": {
