@@ -1,26 +1,28 @@
 {
   "schema_version": 1,
-  "generation_id": "cc5db351ad7bba1f",
-  "generated_at": "2026-12-29T03:41:03Z",
+  "generation_id": "281518a0cd2c53ee",
+  "generated_at": "2026-12-29T04:58:49Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 720,
+    "current": 721,
     "archived": 535,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 28,
+    "succeeded": 26,
     "failed_ids": [
-      "forum-mathematics-pi"
+      "archive-rational-mechanics-analysis",
+      "calculus-variations-pde",
+      "communications-mathematical-physics"
     ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 720,
-    "sha256": "3536695a5c1bb196e100e679fc9396bd343270bcf8f5b4be684b8489a9798911",
-    "bytes": 1481720
+    "count": 721,
+    "sha256": "f11a110ce60dd3f4bb9f3d1c36fc595f0b89d883a6cab524281adea242dadb2c",
+    "bytes": 1483587
   },
   "archives": [
     {

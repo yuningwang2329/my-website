@@ -1,5 +1,28 @@
 [
   {
+    "id": "arxiv:2612.42614",
+    "title": "Angular concentration at vorticity maxima in two-dimensional resistive MHD",
+    "authors": "Hui Zhang",
+    "date": "2026-12-29",
+    "discovered_at": "2026-12-29",
+    "submitted_at": "2026-12-26",
+    "published_online_at": "",
+    "issue_date": "",
+    "source": "Arxiv (math.AP)",
+    "source_group": "math-fluid-pde",
+    "link": "https://arxiv.org/abs/2612.42614",
+    "doi": "",
+    "arxiv_url": "https://arxiv.org/abs/2612.42614",
+    "abstract_en": "We consider the two-dimensional incompressible magnetohydrodynamic equations with magnetic diffusion and no viscosity. Assuming that the maximal existence time $T$ is finite, we prove that a signed radial integral of the second angular mode of the vorticity must grow at every maximum of the absolute vorticity, along a common sequence of times, down to radii of order $\\exp(-κ/h(t))$ with $h(t)=T-t$ and without any upper bound on the blow-up rate. The angular axis is the direction of the magnetic field at the maximizing point. We also obtain a strict lower bound for the accumulated strain in terms of the magnetic field at the maxima, and we discuss the relation of these statements to the known continuation criteria. The results are necessary conditions for a finite-time singularity and are qualitative in the sense that the constants depend on the solution.",
+    "summary_zh": "We consider the two-dimensional incompressible magnetohydrodynamic equations with magnetic diffusion and no viscosity. Assuming that the maximal existence time $T$ is finite, we prove that a signed radial integral of the second angular mod…",
+    "topic": "MHD & Plasma",
+    "topic_tags": [],
+    "tags": [],
+    "relevance": "unknown",
+    "source_id": "arxiv-math-ap",
+    "enrichment_hash": "5b7508c79653733c03a8c060e19e40ead81876caf5edbbfe9fd8441208cfba51"
+  },
+  {
     "id": "arxiv:2612.42309",
     "title": "Long-time instability and sharp stabilization of the implicit midpoint method for the two-dimensional Navier-Stokes equations",
     "authors": "Łukasz Płociniczak",
