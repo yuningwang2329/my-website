@@ -1,28 +1,38 @@
 {
   "schema_version": 1,
-  "generation_id": "281518a0cd2c53ee",
-  "generated_at": "2026-12-29T04:58:49Z",
+  "generation_id": "645a8fec873ef488",
+  "generated_at": "2026-12-29T07:27:58Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 721,
+    "current": 736,
     "archived": 535,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 26,
+    "succeeded": 16,
     "failed_ids": [
+      "analysis-pde",
+      "annales-scientifiques-ens",
+      "annals-math",
       "archive-rational-mechanics-analysis",
       "calculus-variations-pde",
-      "communications-mathematical-physics"
+      "dcds",
+      "duke-mathematical-journal",
+      "forum-mathematics-pi",
+      "inventiones-mathematicae",
+      "jams",
+      "journal-european-mathematical-society",
+      "journal-math-fluid-mechanics",
+      "journal-reine-angewandte-mathematik"
     ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 721,
-    "sha256": "f11a110ce60dd3f4bb9f3d1c36fc595f0b89d883a6cab524281adea242dadb2c",
-    "bytes": 1483587
+    "count": 736,
+    "sha256": "d437a661d2ca1f313822ce71513180e71f32acdc24528c0f902cf4a678bf4e23",
+    "bytes": 1513907
   },
   "archives": [
     {
