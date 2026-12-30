@@ -1,27 +1,24 @@
 {
   "schema_version": 1,
-  "generation_id": "a52dbdd59585584d",
-  "generated_at": "2026-12-30T01:51:35Z",
+  "generation_id": "286d39ede3394fba",
+  "generated_at": "2026-12-30T03:45:50Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 734,
+    "current": 744,
     "archived": 543,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 27,
-    "failed_ids": [
-      "forum-mathematics-pi",
-      "publications-math-ihes"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
-    "count": 734,
-    "sha256": "c3002b54c6bf47cd9072128c38d4df853a065448ed75464c4c31968bd540dde3",
-    "bytes": 1508266
+    "count": 744,
+    "sha256": "35ed1fcdf54ab92b7791b8989be2ed247420be552b38d9eb23d63e4650d34b4f",
+    "bytes": 1530674
   },
   "archives": [
     {
