@@ -1,24 +1,26 @@
 {
   "schema_version": 1,
-  "generation_id": "2dbb3994ce2d095c",
-  "generated_at": "2026-12-31T03:54:37Z",
+  "generation_id": "838965e5d1c098b6",
+  "generated_at": "2026-12-31T06:56:28Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 744,
+    "current": 754,
     "archived": 553,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 29,
-    "failed_ids": []
+    "succeeded": 28,
+    "failed_ids": [
+      "journal-reine-angewandte-mathematik"
+    ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 744,
-    "sha256": "171ced6fc4ee5dec6354025fff33e8bb86fb1668a7920817dd1e63c56143cd07",
-    "bytes": 1532715
+    "count": 754,
+    "sha256": "7015dfa3dfbbf2f2b8b03dca598c75e1390783d2ce82bbc9269efd295cded77e",
+    "bytes": 1555731
   },
   "archives": [
     {
