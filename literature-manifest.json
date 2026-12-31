@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generation_id": "838965e5d1c098b6",
-  "generated_at": "2026-12-31T06:56:28Z",
+  "generation_id": "844ff3c8af9ddddd",
+  "generated_at": "2026-12-31T08:00:07Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
@@ -11,9 +11,10 @@
   },
   "sources": {
     "total": 29,
-    "succeeded": 28,
+    "succeeded": 27,
     "failed_ids": [
-      "journal-reine-angewandte-mathematik"
+      "annals-math",
+      "publications-math-ihes"
     ]
   },
   "current": {
