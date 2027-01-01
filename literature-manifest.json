@@ -1,35 +1,32 @@
 {
   "schema_version": 1,
-  "generation_id": "844ff3c8af9ddddd",
-  "generated_at": "2026-12-31T08:00:07Z",
+  "generation_id": "b4a8e7341248bf1b",
+  "generated_at": "2027-01-01T01:53:41Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 754,
-    "archived": 553,
+    "current": 747,
+    "archived": 560,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 27,
-    "failed_ids": [
-      "annals-math",
-      "publications-math-ihes"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
-    "count": 754,
-    "sha256": "7015dfa3dfbbf2f2b8b03dca598c75e1390783d2ce82bbc9269efd295cded77e",
-    "bytes": 1555731
+    "count": 747,
+    "sha256": "f56d00b1b625163b359c9314efdc276b81bfa3f593f97e59af6ac62ba2907ecf",
+    "bytes": 1540212
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
-      "count": 553,
-      "sha256": "07ba8eb2824266ceb6f20a99cfcac6065da46a2777ce4b167f9100699ac1db05",
-      "bytes": 1129695
+      "count": 560,
+      "sha256": "7354b344227852a2e38aa2a17e649aad90f5a62941a26c5f51882dc10ce7c81a",
+      "bytes": 1145287
     }
   ]
 }
