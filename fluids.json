@@ -1453,29 +1453,6 @@
     "enrichment_hash": "e569c81675a2a476ce880d6ffcac9e80329ee000a7e8fe523257d655071f5502"
   },
   {
-    "id": "doi:10.1112/jlms.70805",
-    "title": "On a local existence theorem for the evolution equation of viscous gaseous stars in a physical vacuum",
-    "authors": "Demin Wang, Jiawen Zhang, Shengguo Zhu",
-    "date": "2026-12-25",
-    "discovered_at": "2026-12-25",
-    "submitted_at": "",
-    "published_online_at": "2026-12-23",
-    "issue_date": "2027-01",
-    "source": "J. Lond. Math. Soc.",
-    "source_group": "high-general-math",
-    "link": "https://doi.org/10.1112/jlms.70805",
-    "doi": "10.1112/jlms.70805",
-    "arxiv_url": "",
-    "abstract_en": "Abstract\n                  This paper focuses on the free boundary problem of the three‐dimensional compressible Navier–Stokes–Poisson equations with degenerate viscosities for self‐gravitating viscous gaseous stars. For spherically symmetric barotropic motion, we establish the local‐in‐time existence of the unique classical solution. The solutions obtained here are classical up to the moving vacuum boundary for , where  is the local existence time. The density exhibits the physical vacuum boundary behavior of the Lane–Emden star configuration for all adiabatic exponents .",
-    "summary_zh": "Abstract This paper focuses on the free boundary problem of the three‐dimensional compressible Navier–Stokes–Poisson equations with degenerate viscosities for self‐gravitating viscous gaseous stars. For spherically symmetric barotropic mot…",
-    "topic": "Free Boundary, Water Waves & Multiphase",
-    "topic_tags": [],
-    "tags": [],
-    "relevance": "unknown",
-    "source_id": "journal-london-mathematical-society",
-    "enrichment_hash": "37a5a2b4259dcd1eb6420e0482f775987e8066aa1c4b814780cbed3947816214"
-  },
-  {
     "id": "arxiv:2612.41376",
     "title": "Liouville criteria at the vorticity exponent $15/8$ for the stationary Navier--Stokes equations in $\\mathbb{R}^3$",
     "authors": "Zhibing Zhang",
@@ -8170,7 +8147,7 @@
     "link": "https://doi.org/10.1137/25m1758155",
     "doi": "10.1137/25m1758155",
     "arxiv_url": "",
-    "abstract_en": "Abstract.\n                  For the hyperdissipative Navier–Stokes equations (up to Lions index) driven by a linear multiplicative noise and a specific random force term, we prove nonuniqueness of global in time probabilistically strong Leray–Hopf solutions by a straightforward construction without stopping time technique. As a second result, we derive local nonuniqueness of the system driven by a linear multiplicative noise and a specific DETERMINISTIC force term. Such nonuniqueness is robust in the sense that we are allowed to perturb the deterministic force term in an appropriate way. This is closely related to a critical condition on the force term under which the system is locally well-posed.",
+    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6424-6459, December 2026.   Abstract. For the hyperdissipative Navier–Stokes equations (up to Lions index) driven by a linear multiplicative noise and a specific random force term, we prove nonuniqueness of global in time probabilistically strong Leray–Hopf solutions by a straightforward construction without stopping time technique. As a second result, we derive local nonuniqueness of the system driven by a linear multiplicative noise and a specific DETERMINISTIC force term. Such nonuniqueness is robust in the sense that we are allowed to perturb the deterministic force term in an appropriate way. This is closely related to a critical condition on the force term under which the system is locally well-posed.",
     "summary_zh": "Abstract. For the hyperdissipative Navier–Stokes equations (up to Lions index) driven by a linear multiplicative noise and a specific random force term, we prove nonuniqueness of global in time probabilistically strong Leray–Hopf solutions…",
     "topic": "Navier–Stokes & Viscous Flow",
     "topic_tags": [
@@ -8179,7 +8156,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "d9bfdec97a083c4f20a82ddd63607ec6176e1107c83def7a5e699aa9d38b9571"
+    "enrichment_hash": "f7d884bcec3facd4a9c8fe331de9ba97044f2c36b6015cd04b4aac25c96b7472"
   },
   {
     "id": "arxiv:2611.33110",
@@ -8893,7 +8870,7 @@
     "link": "https://doi.org/10.1137/25m179703x",
     "doi": "10.1137/25m179703x",
     "arxiv_url": "",
-    "abstract_en": "Abstract.\n                  Motivated by the interactions between wind and water, this paper investigates the dynamics of interfacial waves in general two-phase flows, characterized as free-boundary problems governed by the Euler equations. We provide a comprehensive derivation of the linearized system for these general two-phase configurations. Then, we study the instability of wave perturbations around steady circular flows, deriving a semicircle law that restricts the locations of unstable modes. Finally, we establish necessary and sufficient conditions for the instability of such interfacial waves specifically in perturbed Taylor–Couette flows.",
+    "abstract_en": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6400-6423, December 2026.   Abstract. Motivated by the interactions between wind and water, this paper investigates the dynamics of interfacial waves in general two-phase flows, characterized as free-boundary problems governed by the Euler equations. We provide a comprehensive derivation of the linearized system for these general two-phase configurations. Then, we study the instability of wave perturbations around steady circular flows, deriving a semicircle law that restricts the locations of unstable modes. Finally, we establish necessary and sufficient conditions for the instability of such interfacial waves specifically in perturbed Taylor–Couette flows.",
     "summary_zh": "SIAM Journal on Mathematical Analysis, Volume 58, Issue 6, Page 6400-6423, December 2026. Abstract. Motivated by the interactions between wind and water, this paper investigates the dynamics of interfacial waves in general two-phase flows,…",
     "topic": "Hydrodynamic Stability",
     "topic_tags": [
@@ -8903,7 +8880,7 @@
     "tags": [],
     "relevance": "unknown",
     "source_id": "siam-journal-mathematical-analysis",
-    "enrichment_hash": "2cb4e2568e581f845759a9dcc15c622abf8107aa7bbcffbb6dfd7f68d70c772b"
+    "enrichment_hash": "80587f9325efb4ce5fb0339b081768bd3db35d951b918663b2d30aa2885bfe44"
   },
   {
     "id": "doi:10.1137/25m1730120",

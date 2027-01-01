@@ -1,32 +1,34 @@
 {
   "schema_version": 1,
-  "generation_id": "b4a8e7341248bf1b",
-  "generated_at": "2027-01-01T01:53:41Z",
+  "generation_id": "10724639fb972874",
+  "generated_at": "2027-01-01T04:04:25Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 747,
+    "current": 746,
     "archived": 560,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 29,
-    "failed_ids": []
+    "succeeded": 28,
+    "failed_ids": [
+      "arxiv-math-ap"
+    ]
   },
   "current": {
     "path": "fluids.json",
-    "count": 747,
-    "sha256": "f56d00b1b625163b359c9314efdc276b81bfa3f593f97e59af6ac62ba2907ecf",
-    "bytes": 1540212
+    "count": 746,
+    "sha256": "93690ab11cff3d6aec2a2c83d032c10d58c89d22aedf6a9da574dd0c645e1f75",
+    "bytes": 1538643
   },
   "archives": [
     {
       "year": 2026,
       "path": "archive/archive_2026.json",
       "count": 560,
-      "sha256": "7354b344227852a2e38aa2a17e649aad90f5a62941a26c5f51882dc10ce7c81a",
-      "bytes": 1145287
+      "sha256": "1d3a4bcef48a11f9bd1d3b79ac5c4245803b540324f9403b0da7aeea0ed6701a",
+      "bytes": 1144791
     }
   ]
 }
