@@ -1,26 +1,24 @@
 {
   "schema_version": 1,
-  "generation_id": "10724639fb972874",
-  "generated_at": "2027-01-01T04:04:25Z",
+  "generation_id": "d8f8c0694673e832",
+  "generated_at": "2027-01-01T07:19:20Z",
   "policy_version": "4",
   "window_days": 90,
   "counts": {
-    "current": 746,
+    "current": 772,
     "archived": 560,
     "review": 2000
   },
   "sources": {
     "total": 29,
-    "succeeded": 28,
-    "failed_ids": [
-      "arxiv-math-ap"
-    ]
+    "succeeded": 29,
+    "failed_ids": []
   },
   "current": {
     "path": "fluids.json",
-    "count": 746,
-    "sha256": "93690ab11cff3d6aec2a2c83d032c10d58c89d22aedf6a9da574dd0c645e1f75",
-    "bytes": 1538643
+    "count": 772,
+    "sha256": "6cabdcde095163bbffab618738d8312ad1c356450e9a002bd7023dd7e8e4e902",
+    "bytes": 1595917
   },
   "archives": [
     {
