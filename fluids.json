@@ -1,28 +1,5 @@
 [
   {
-    "id": "doi:10.1112/jlms.70805",
-    "title": "On a local existence theorem for the evolution equation of viscous gaseous stars in a physical vacuum",
-    "authors": "Demin Wang, Jiawen Zhang, Shengguo Zhu",
-    "date": "2027-01-02",
-    "discovered_at": "2027-01-02",
-    "submitted_at": "",
-    "published_online_at": "2026-12-23",
-    "issue_date": "2027-01",
-    "source": "J. Lond. Math. Soc.",
-    "source_group": "high-general-math",
-    "link": "https://doi.org/10.1112/jlms.70805",
-    "doi": "10.1112/jlms.70805",
-    "arxiv_url": "",
-    "abstract_en": "Abstract\n                  This paper focuses on the free boundary problem of the three‐dimensional compressible Navier–Stokes–Poisson equations with degenerate viscosities for self‐gravitating viscous gaseous stars. For spherically symmetric barotropic motion, we establish the local‐in‐time existence of the unique classical solution. The solutions obtained here are classical up to the moving vacuum boundary for , where  is the local existence time. The density exhibits the physical vacuum boundary behavior of the Lane–Emden star configuration for all adiabatic exponents .",
-    "summary_zh": "Abstract This paper focuses on the free boundary problem of the three‐dimensional compressible Navier–Stokes–Poisson equations with degenerate viscosities for self‐gravitating viscous gaseous stars. For spherically symmetric barotropic mot…",
-    "topic": "Free Boundary, Water Waves & Multiphase",
-    "topic_tags": [],
-    "tags": [],
-    "relevance": "unknown",
-    "source_id": "journal-london-mathematical-society",
-    "enrichment_hash": "37a5a2b4259dcd1eb6420e0482f775987e8066aa1c4b814780cbed3947816214"
-  },
-  {
     "id": "doi:10.1002/cpa.70055",
     "title": "A Geometric Characterization of Steady Laminar Flow",
     "authors": "Theodore D. Drivas, Marc Nualart",
